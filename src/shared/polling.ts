@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The rules of the polling triggers that list resources by creation time. Every page is read
  * anyway, so the rules only decide which of the listed items a poll can return.

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Readers of the values that a user types or maps into a field. An empty value gives `undefined`,
  * except in readRequiredString. A value that a reader cannot use, also one of the wrong type,

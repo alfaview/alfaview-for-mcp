@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Rooms and breakout rooms (the API calls them subrooms) for the MCP tools. The API shapes and the
 // rules that do not depend on MCP are in ../shared/rooms.ts.
 import type { ApiResponse, CallApi } from '../alfaview/client.ts';

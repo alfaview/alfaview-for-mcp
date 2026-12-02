@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The answers of the person to the questions of the server in the model eval (eval/elicitation.ts
 // and the hook eval/elicitation-hook.ts).
 import assert from 'node:assert/strict';

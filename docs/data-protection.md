@@ -72,7 +72,8 @@ These three protections do not depend on the model of the assistant:
    ([The alfaview user and its permissions](configuration.md#the-alfaview-user-and-its-permissions)).
 2. The permission prompt of the AI assistant. Allow only the tools of the list in
    [Permission rules of Claude Code](clients.md#permission-rules-of-claude-code) without a prompt.
-   Keep every other tool on the prompt.
+   Keep every other tool on the prompt. Claude Desktop shows the prompt only in **Manual mode**
+   ([Install the MCP bundle](clients.md#install-the-mcp-bundle)).
 3. `ALFAVIEW_ACCESS_LEVEL` and `ALFAVIEW_TOOLS`. The server offers only the tools of its level that
    `ALFAVIEW_TOOLS` names, and an AI assistant can call no other tool
    ([Access levels](access-levels.md)).
@@ -133,8 +134,13 @@ expired guest links, need no names. For such a job, set up an entry of its own w
 ## The place of the API key
 
 The API key is a secret. The setup keeps it out of the shell history and out of shared files.
-Claude Code (scopes `local` and `user`) and Claude Desktop keep the values of a server entry in
-their configuration files. These files hold the values in plain text.
+Claude Code (scopes `local` and `user`) and Claude Desktop keep the values of a manual server entry
+in their configuration files. These files hold the values in plain text.
+
+The MCP bundle of Claude Desktop marks the API key as sensitive
+([Install the MCP bundle](clients.md#install-the-mcp-bundle)). For such a setting, the MCP bundle
+specification tells the app to "mask input and store securely". The specification does not say
+where Claude Desktop keeps the value.
 
 With the plugin, Claude Code keeps the key in its credential store, not in `settings.json`
 ([Install the plugin](clients.md#install-the-plugin)). The credential store differs for each

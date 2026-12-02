@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 import assert from 'node:assert/strict';
 import { describe, it, mock } from 'node:test';
 import { createLogger } from '../src/log.ts';

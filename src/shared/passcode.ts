@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The passcode of a room. A passcode is a credential: output it only from the operations that read
  * or regenerate it.

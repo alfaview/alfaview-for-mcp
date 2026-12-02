@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The people who are connected to a room now, with the start of each visit and the guest link of
 // each guest.
 import type { CallApi } from '../alfaview/client.ts';

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The flows A to H of docs/examples.md over stdio with ALFAVIEW_PERSONAL_DATA=omit. They work by
 // IDs, times, counts and states, and no result holds the name or the email address of a guest. The
 // tests run in order and share the server and the state.

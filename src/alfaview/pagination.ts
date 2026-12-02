@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The page requests of the server for the paginated lists of alfaview, with the page rules of
 // ../shared/pagination.ts. A tool reads the pages of a list first, then sorts and filters them.
 import { readAllPages, readPageBody, type Page, type PageList } from '../shared/pagination.ts';

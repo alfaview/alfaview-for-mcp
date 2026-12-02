@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The Elicitation hook of each eval run (runner.ts). Claude Code runs it for each question of the
 // server, with the question as JSON on stdin:
 //

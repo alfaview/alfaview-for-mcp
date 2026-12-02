@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The times of tool results: ISO 8601 with the offset of a time zone and whole seconds, so that a
 // model reads the local time without a conversion from UTC. The other time rules come from
 // ../shared/time.ts.

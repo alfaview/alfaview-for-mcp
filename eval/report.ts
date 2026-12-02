@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The records of the runs, the summary of an invocation, the printed tables and the comparison of
 // two summaries.
 import { ACCESS_LEVELS } from '../src/levels.ts';

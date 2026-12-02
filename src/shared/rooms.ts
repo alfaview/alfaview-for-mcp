@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Rules for alfaview rooms: paths, output mappers, list sorts and searches, the room types of the
  * company's plan, breakout rooms (the API calls them subrooms) and the checks of the room fields.

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The tasks of the model eval (eval/tasks.ts). The tests run no model. They check the form of each
 // task, that the untouched state fails a write and passes a negative task, and that the checks of
 // several tasks pass a right outcome and fail a wrong one, with requests that meet the API spec.

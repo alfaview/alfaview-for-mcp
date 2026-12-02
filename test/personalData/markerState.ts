@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The alfaview company of the marker test of the option Personal data, as the state of the fake API
 // of fake-api/server.ts. The markers are in lower case, because the checks read the text in lower
 // case.

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The command line of the eval: runs the tasks, writes the records and the summary into
 // eval/results/, and prints a table per model. `--compare a.json b.json` prints the differences of
 // two summaries, and `--bar` adds the acceptance bar (bar.ts). The README of this folder describes

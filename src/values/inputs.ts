@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The readers of the dates, times and time zones of tool inputs. zod checks the types of the
 // inputs first, so the readers take text only. Their errors are ToolError with code InvalidInput.
 import { invalidInput } from '../alfaview/errors.ts';

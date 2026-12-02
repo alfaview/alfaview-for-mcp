@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The user tools: find_users of the level `manage`, and invite_user and delete_user of the level
 // `full`. Only invite_user makes alfaview send an email, and it needs sendEmail true.
 import * as z from 'zod';

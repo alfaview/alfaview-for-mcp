@@ -2,11 +2,13 @@
 
 Add the server to your AI assistant, so that the assistant can call the tools of the server.
 
-The server has run in Claude Code. The server has not run in Claude Desktop or Cursor yet.
+The server has run in Claude Code, and as the MCP bundle in Claude Desktop 18.19841.1 on macOS.
+The server has not run in Cursor yet.
 
 ## Before you start
 
-- Node.js 22 or newer on the computer of the AI assistant, with access to the npm registry.
+- Node.js 22 or newer on the computer of the AI assistant, with access to the npm registry. The
+  MCP bundle of Claude Desktop needs neither ([Install the MCP bundle](#install-the-mcp-bundle)).
 - The company ID, the client ID and the API key of a dedicated alfaview user. The administration
   interface of alfaview shows them as the account ID, the alias and the code
   ([The alfaview user and its permissions](configuration.md#the-alfaview-user-and-its-permissions)).
@@ -69,12 +71,13 @@ room settings. The plugin needs Claude Code 2.1.271 or later (`claude --version`
    claude plugin install alfaview-mcp@alfaview
    ```
 
-2. Start Claude Code, and run `/plugin configure alfaview-mcp@alfaview`. Enter the company ID, the
-   client ID and the API key. Do not give the API key with `--config` on the command line, because
+2. In Claude Code, run `/plugin configure alfaview-mcp@alfaview`. Enter the company ID, the client
+   ID and the API key. Do not give the API key with `--config` on the command line, because
    the shell keeps it in its history. The other settings have defaults: the access level
    `standard`, the option Personal data `include` and the time zone, empty for Europe/Berlin.
-3. Start a new session. Claude Code starts the server only when the three required settings have a
-   value.
+3. Run `/reload-plugins` in the same session, or start a new session. Claude Code starts the server
+   only when the three required settings have a value. The save of the settings alone does not
+   start it.
 
 - Claude Code keeps the API key in its credential store, not in `settings.json`. On macOS, this is
   the Keychain. On Linux and Windows, it is the file `~/.claude/.credentials.json`, which holds the
@@ -203,22 +206,44 @@ reads `${NAME}` from its own environment in `command`, `args` and `env`:
   file. The server signs in to alfaview at its first tool call, so this check leaves no session in
   alfaview.
 - `claude mcp list` shows the server of the plugin as `plugin:alfaview-mcp:alfaview`, when its
-  three required settings have a value.
+  three required settings have a value. It shows the manual entry as `alfaview`.
 - `/mcp` in a Claude Code session shows the state of the server and its tools.
-- Claude Code shows the tools of the entry `alfaview` as `mcp__alfaview__<tool>`, for example
-  `mcp__alfaview__find_rooms`. It shows the tools of the plugin as
-  `mcp__plugin_alfaview-mcp_alfaview__<tool>`.
+- Claude Code shows the tools of the plugin as `mcp__plugin_alfaview-mcp_alfaview__<tool>`, for
+  example `mcp__plugin_alfaview-mcp_alfaview__find_rooms`. It shows the tools of the entry
+  `alfaview` as `mcp__alfaview__<tool>`, for example `mcp__alfaview__find_rooms`.
 
 ### Permission rules of Claude Code
 
 Claude Code asks before each tool call unless a rule allows the tool. A rule names the tool with
-the prefix of its entry: `mcp__<entry>__<tool>` for a manual entry, and
-`mcp__plugin_alfaview-mcp_alfaview__<tool>` for the plugin.
+the prefix of its server: `mcp__plugin_alfaview-mcp_alfaview__<tool>` for the plugin, and
+`mcp__<entry>__<tool>` for a manual entry.
 
 Allow only the read tools that return no credentials. A rule in `~/.claude/settings.json` applies
 only to you, in all your projects, and suits the plugin at the scope `user`. A rule in
-`.claude/settings.json` of a project applies to everyone who works in the project. These are the
-rules for the manual entries of [Server entries](access-levels.md#server-entries):
+`.claude/settings.json` of a project applies to everyone who works in the project. Add the rules
+to `permissions.allow` of the file, and keep its other keys, such as `pluginConfigs` of the
+plugin.
+
+These are the rules for the plugin. At the level `manage`, also allow `get_account` and
+`get_room_settings`:
+
+```json
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_alfaview-mcp_alfaview__find_rooms",
+      "mcp__plugin_alfaview-mcp_alfaview__find_meetings",
+      "mcp__plugin_alfaview-mcp_alfaview__find_room_participants",
+      "mcp__plugin_alfaview-mcp_alfaview__get_room_attendance",
+      "mcp__plugin_alfaview-mcp_alfaview__get_guest_link_attendance",
+      "mcp__plugin_alfaview-mcp_alfaview__get_company_statistics"
+    ]
+  }
+}
+```
+
+These are the same rules for the manual entries of
+[Server entries](access-levels.md#server-entries):
 
 ```json
 {
@@ -240,25 +265,7 @@ rules for the manual entries of [Server entries](access-levels.md#server-entries
 `get_company_statistics` is the tool of the entry `alfaview-admin`, and `get_account` and
 `get_room_settings` are tools of the level `manage`, here in an entry `alfaview-manage`.
 
-These are the same rules for the plugin. At the level `manage`, also allow `get_account` and
-`get_room_settings`:
-
-```json
-{
-  "permissions": {
-    "allow": [
-      "mcp__plugin_alfaview-mcp_alfaview__find_rooms",
-      "mcp__plugin_alfaview-mcp_alfaview__find_meetings",
-      "mcp__plugin_alfaview-mcp_alfaview__find_room_participants",
-      "mcp__plugin_alfaview-mcp_alfaview__get_room_attendance",
-      "mcp__plugin_alfaview-mcp_alfaview__get_guest_link_attendance",
-      "mcp__plugin_alfaview-mcp_alfaview__get_company_statistics"
-    ]
-  }
-}
-```
-
-For each entry:
+For the plugin and each entry:
 
 - Keep these tools on the prompt: `get_room` (passcode), `get_meeting`, `find_guest_links` and
   `find_group_links` (join URLs), `find_users` (the names and email addresses of all users), and
@@ -269,11 +276,70 @@ For each entry:
 
 ## Set up Claude Desktop
 
+### Install the MCP bundle
+
+The MCP bundle `alfaview-for-mcp.mcpb` is one file that holds the server and its packages. Claude
+Desktop for macOS and Windows runs it with the Node.js that comes with the app. So the bundle needs
+no Node.js on your computer and no access to the npm registry.
+
+1. Download the bundle of the newest release:
+   [`alfaview-for-mcp.mcpb`](https://github.com/alfaview/alfaview-for-mcp/releases/latest/download/alfaview-for-mcp.mcpb).
+2. Open the file with Claude Desktop. Claude Desktop shows an installation dialog.
+3. Enter the company ID, the client ID and the API key. The other settings have defaults: the
+   access level `standard`, the option Personal data `include` and the time zone, empty for
+   Europe/Berlin.
+4. On the page of the bundle in Claude Desktop, turn on **Enabled**. The bundle can stay off after
+   the install.
+5. Ask Claude: "Which alfaview rooms can you see?" In **Manual mode**, Claude Desktop asks you to
+   allow `find_rooms`. The answer lists the rooms.
+
+The page of the bundle has **Configure** for the settings and **Uninstall** to remove the bundle.
+Its **Tool permissions** put the tools of the level `standard` into the groups **Read-only tools**
+(9) and **Write/delete tools** (8). You can set a tool or a group to **Always allow**,
+**Needs approval** or **Blocked**. Each tool starts at **Needs approval**, and that setting applies
+in **Manual mode**: Claude asks before each call. In **Auto mode**, Claude can call a tool without
+a question, also at **Needs approval**, unless an automatic check of Claude Desktop blocks the
+call. The write/delete tools include `regenerate_room_passcode`, whose old passcode stops at once,
+and `delete_guest_link`. To keep a person on each write and delete, use **Manual mode**, set the
+group **Write/delete tools** to **Blocked**, or set the access level `read`.
+
+- The bundle has the settings of the Claude Code plugin. Type the access level `read`, `standard`
+  or `manage`, and the option Personal data `include` or `omit`, in lowercase. The time zone is an
+  IANA name, such as `America/New_York`.
+- The bundle offers all tools of its access level. So it also offers `get_company_statistics`,
+  which needs the user permission Manage Company
+  ([Server entries](access-levels.md#server-entries)). The bundle file lists the tools of the
+  level `standard`, its default. At the level `read`, the server offers fewer tools.
+- The bundle does not start at the level `full`. For `full`, or for a list of tools in
+  `ALFAVIEW_TOOLS`, edit the configuration file
+  ([Edit the configuration file](#edit-the-configuration-file)).
+- The format of the MCP bundle had the name Desktop Extensions (`.dxt`) before.
+- The bundle marks the API key as sensitive. For such a setting, the MCP bundle specification
+  tells the app to "mask input and store securely". It does not say where Claude Desktop keeps the
+  value ([The place of the API key](data-protection.md#the-place-of-the-api-key)).
+- The bundle runs the version of the server of its release. For a newer version, download the
+  bundle of the newer release and open it.
+- For one company, keep only one of the two: the bundle or the entry `alfaview` of the
+  configuration file.
+
+### Edit the configuration file
+
+Add an entry to the configuration file of Claude Desktop. This way needs Node.js, as
+[Before you start](#before-you-start) says.
+
+- For a list of tools in `ALFAVIEW_TOOLS`, add [the server entry](#the-server-entry).
+- For the level `full`, add the entry `alfaview-full` of
+  [The level full](access-levels.md#the-level-full) and [Server entries](access-levels.md#server-entries),
+  with `ALFAVIEW_DANGEROUSLY_ALLOW_FULL_ACCESS`. Next to the bundle, give it only the tools of
+  `full` in `ALFAVIEW_TOOLS`:
+  `add_room_permission,update_room_permission,remove_room_permission,invite_user,delete_user,delete_room`.
+  Without this list, each tool of the level of the bundle comes two times.
+
 1. Open the configuration file: in Claude Desktop, select **Settings > Developer > Edit Config**.
    The file is `~/Library/Application Support/Claude/claude_desktop_config.json` on macOS,
    `%APPDATA%\Claude\claude_desktop_config.json` on Windows and
    `~/.config/Claude/claude_desktop_config.json` on Linux.
-2. Add [the server entry](#the-server-entry) to the file.
+2. Add the entry to the file.
 3. Quit Claude Desktop and start it again. It reads the file only at start.
 
 - The file holds the key in plain text. Keep it readable for your user only.

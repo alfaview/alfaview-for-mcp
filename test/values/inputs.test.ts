@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The readers of src/values/inputs.ts. The tests of readDateTime check what it adds to
 // parseDateTime: the ToolError, undefined, and an unknown zone as a programming error. The tests of
 // readTimeZone also run the time zone vectors of test/vectors/date-time.json.

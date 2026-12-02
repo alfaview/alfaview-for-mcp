@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The statistics tool get_company_statistics. It needs the user permission Manage Company, which
 // the recommended API key does not have, so docs/access-levels.md sets it up in a server entry of
 // its own.

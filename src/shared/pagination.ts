@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The page rules of alfaview's paginated lists (`{ data, nextPageToken? }`): the check of one page
  * answer and the loop over the pages with its stop rules. The caller passes the request of one

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The summary, the tables and the comparison of the model eval (eval/report.ts).
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';

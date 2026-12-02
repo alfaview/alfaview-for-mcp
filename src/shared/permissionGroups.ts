@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The permission groups of the company (`GET /v2/permission-groups`). Guest links and group links
  * refer to a group by ID. A company can rename the default groups, so the group named Guest is

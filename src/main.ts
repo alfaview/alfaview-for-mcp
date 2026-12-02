@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The command alfaview-mcp. The MCP client starts it and talks to it over standard input and
 // output, and the log goes to stderr. It logs in to alfaview at the first request of a tool call,
 // never at start, so that a client that starts the server only for a health check makes no login.

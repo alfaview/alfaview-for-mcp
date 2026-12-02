@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The settings of a room (its features, transcription and translation, and file sharing with the
 // storage left) and the languages that alfaview offers.
 import type { CallApi } from '../alfaview/client.ts';

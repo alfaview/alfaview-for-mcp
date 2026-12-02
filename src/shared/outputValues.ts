@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Converters from API response values to output values. Every output mapper emits every
  * documented key, so a value that is absent, empty or of an unexpected type becomes `null`

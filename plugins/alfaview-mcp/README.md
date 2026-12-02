@@ -37,10 +37,10 @@ claude plugin install alfaview-mcp@alfaview
 - Run `/plugin configure alfaview-mcp@alfaview` in the session, and enter the company ID, the
   client ID and the API key. Do not give the API key with `--config` on the command line, because
   the shell keeps it in its history.
-- Start a new session. Claude Code starts the server only when the three required settings have a
-  value.
+- Run `/reload-plugins` in the session, or start a new session. Claude Code starts the server only
+  when the three required settings have a value. The save of the settings alone does not start it.
 - To change the settings later, run `/plugin` in a session, open `alfaview-mcp` on the tab
-  Installed, and select Configure options. Then start a new session.
+  Installed, and select Configure options. Then run `/reload-plugins`, or start a new session.
 
 ## Settings
 

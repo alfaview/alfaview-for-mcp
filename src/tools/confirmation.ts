@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The question to the person before delete_room and delete_user. Both tools ask the person
 // through elicitation in form mode, and each round of the question is a new call of the tool.
 import { randomBytes } from 'node:crypto';

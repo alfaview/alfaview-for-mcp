@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Company statistics of `GET /v2/stats?from=&to=&stepDurationHours=`: the checks of the request
  * and the output of its periods.

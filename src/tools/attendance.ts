@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The attendance tools get_room_attendance and get_guest_link_attendance. alfaview keeps a session
 // for 62 days after it ends, but its userId and name only for 40 days after the join. A window is
 // at most 26 hours long, and alfaview counts every connection, also time in the waiting room.

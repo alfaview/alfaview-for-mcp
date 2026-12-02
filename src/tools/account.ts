@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The account tools get_account and update_own_user. Both work with the API key's user, whom
 // alfaview finds from the token.
 import * as z from 'zod';

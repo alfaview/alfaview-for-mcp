@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The preload of every test that starts the built server, which sends its requests only to the
 // production API. Node loads it with `--import` before dist/main.js, so its fetch sends each such
 // request to the local server of the test, and refuses every other URL.

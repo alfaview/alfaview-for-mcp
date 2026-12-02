@@ -9,9 +9,13 @@ Find the reason of a problem in the log of the server, then fix it.
   `claude --debug-file <path> mcp list` writes the output of the start of each server. Claude Code
   writes each line of the server after `[ERROR]` and `Server stderr:`, also when nothing failed.
   One entry of the file can hold two lines of the server, with `\n` between them.
-- Claude Desktop: the file `mcp-server-<entry>.log`, with the name of the entry, such as
-  `mcp-server-alfaview.log` or `mcp-server-alfaview-manage.log`. It is in `~/Library/Logs/Claude`
-  on macOS, in `%APPDATA%\Claude\logs` on Windows and in `~/.config/Claude/logs` on Linux.
+- Claude Desktop: a file `mcp-server-<name>.log` for each server, in `~/Library/Logs/Claude` on
+  macOS, in `%APPDATA%\Claude\logs` on Windows and in `~/.config/Claude/logs` on Linux. For a
+  server entry, `<name>` is the name of the entry, such as `mcp-server-alfaview.log` or
+  `mcp-server-alfaview-manage.log`. For the MCP bundle, `mcp-server-alfaview.log` holds only the
+  messages of Claude Desktop about the server. Claude Desktop writes the lines of the server into
+  `main.log` of the same folder, after `[UtilityProcess stderr]`. On macOS,
+  `grep 'alfaview-mcp:' ~/Library/Logs/Claude/main.log` shows them.
 - Cursor: the Output panel, MCP Logs.
 
 ## Read the log
@@ -52,6 +56,17 @@ Claude Code, `claude --debug-file <path> mcp list` writes these lines to the fil
 | `ALFAVIEW_TIME_ZONE is not a valid time zone. ...` | Use an IANA name such as `America/New_York`, or leave the variable empty for `Europe/Berlin`. The value `Local` and offsets such as `+01:00` are not time zones here. |
 | `ALFAVIEW_PERSONAL_DATA must be include or omit, or empty for include.` | Write `include` or `omit` in lowercase, or leave the variable out for `include`. |
 | `NODE_TLS_REJECT_UNAUTHORIZED is 0, ...` | Remove this variable from the environment of the client. |
+
+The MCP bundle of Claude Desktop sets the variables from its settings, so correct the setting of
+the bundle that a line names:
+
+- `Missing configuration`: the Company ID, the Client ID or the API key. A value of spaces only
+  counts as missing.
+- `ALFAVIEW_ACCESS_LEVEL`, `ALFAVIEW_PERSONAL_DATA` or `ALFAVIEW_TIME_ZONE`: the Access level, the
+  Personal data or the Time zone.
+
+The bundle does not start at the level `full`. For `full`, edit the configuration file
+([Edit the configuration file](clients.md#edit-the-configuration-file)).
 
 ## A tool call fails
 
@@ -97,7 +112,8 @@ After a change of the configuration, restart the server:
   the variable.
 
 A restart also starts a newer version of the package, when npm has one and the entry names no
-version ([The server entry](clients.md#the-server-entry)).
+version ([The server entry](clients.md#the-server-entry)). The MCP bundle keeps the version of its
+release.
 
 ## Check the result
 

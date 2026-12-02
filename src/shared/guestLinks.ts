@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Guest links: their output, filters and checks, and the cleanup of expired links. alfaview lists
  * links page by page, with no filter by email, origin or time, so every search reads all pages of

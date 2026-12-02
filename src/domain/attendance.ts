@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Attendance for the MCP tools, with the room report of get_room_attendance. The API shapes and the
 // session rules are in ../shared/attendance.ts.
 import type { CallApi } from '../alfaview/client.ts';

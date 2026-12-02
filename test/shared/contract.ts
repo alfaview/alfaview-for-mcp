@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The contract check of the tests: whether a mocked request fits the OpenAPI 3.1 spec of the
  * alfaview API.

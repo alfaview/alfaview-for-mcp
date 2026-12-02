@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+# SPDX-License-Identifier: MIT
+
 name: Bug report
 description: Report a problem with the server.
 labels: ["bug"]

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The output schemas of the tools: the open form that the server advertises and checks, its JSON
 // Schema, and the path of a key that does not fit.
 import assert from 'node:assert/strict';

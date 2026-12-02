@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Reads the output of `claude -p --output-format stream-json --verbose` (parseStream), and tells
 // whether a run counts (invalidReasons) and whether it has a problem that the server can cause
 // (runProblems).

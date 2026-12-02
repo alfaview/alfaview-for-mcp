@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The stub MCP server of `--probe-elicitation` (cli.ts, runner.ts): it shows whether Claude Code in
 // `claude -p` sends a question of the server to the Elicitation hook of the run, and whether the
 // answer of the hook comes back to the server. It speaks JSON-RPC over stdio without an SDK, so

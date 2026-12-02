@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // find_room_participants through an MCP SDK client.
 //
 // The participant fixture holds, at NOW (09:00 UTC, 11:00 in Berlin):

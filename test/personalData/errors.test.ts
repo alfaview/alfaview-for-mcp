@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The error texts of create_guest_links and update_guest_link with Include and Leave out, and the
 // key `index` of create_guest_links. A 422 of these tools can repeat an email address of the
 // input, so Leave out hides the texts of alfaview in a 422. The texts of a 400, and of a 422 of

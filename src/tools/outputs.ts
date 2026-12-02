@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The output schemas of the tools. The tests check each result against the strict zod shape. The
 // server advertises and checks an open form that allows other keys, so that a rare extra key
 // cannot break a call whose write alfaview already did.

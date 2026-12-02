@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The transcription and translation settings of a room, the languages that alfaview offers, and
  * the check of language codes against them. alfaview answers 422 to a `PATCH` that sets

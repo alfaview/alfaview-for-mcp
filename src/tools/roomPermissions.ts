@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The room permission tools: find_room_permissions of the level `manage`, and the three writes of
 // the level `full`. The writes refuse a meeting room, where alfaview emails a user whose entry is
 // added or removed, and a change that locks out the API key's user. No tool emails anyone.

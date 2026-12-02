@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The MCP server: its name, its instructions for the model, its tools for each access level, and
 // the factory that serves it over stdio in both eras of the protocol (2025 and 2026-07-28).
 import { McpServer, type McpServerFactory } from '@modelcontextprotocol/server';
@@ -29,7 +32,7 @@ import { FULL_USER_TOOLS, USER_TOOLS } from './tools/users.ts';
 export const SERVER_NAME = 'alfaview';
 
 /** Equals the version of package.json, which test/server.test.ts checks. */
-export const SERVER_VERSION = '0.4.0';
+export const SERVER_VERSION = '0.5.0';
 
 /** The most rounds of a question to the person in one tool call. */
 export const INPUT_ROUNDS = 2;

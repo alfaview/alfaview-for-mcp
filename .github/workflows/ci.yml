@@ -1,5 +1,8 @@
+# SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+# SPDX-License-Identifier: MIT
+
 # Runs the gates of the package on each push and pull request. publish.yml
-# runs the same gates before it publishes a version.
+# runs the same gates, except the bundle step, before it publishes a version.
 #
 # This repository is a copy of the source repository of alfaview. A pull
 # request is not merged here: when a maintainer accepts the change, the
@@ -56,6 +59,9 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Bundle
+        run: npm run bundle
 
       - name: Pack
         run: npm pack

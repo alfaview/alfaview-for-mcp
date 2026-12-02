@@ -1,0 +1,14 @@
+# The copyright and the license of each file that holds no SPDX lines, by the REUSE
+# specification (https://reuse.software/spec-3.3/). The alfaview logo is a brand asset: the MIT
+# license does not apply to it (TRADEMARKS.md).
+version = 1
+
+[[annotations]]
+path = ["**.json", "**.md"]
+SPDX-FileCopyrightText = "2026 alfaview Video Conferencing Systems GmbH & Co. KG"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["icon.png"]
+SPDX-FileCopyrightText = "2026 alfaview Video Conferencing Systems GmbH & Co. KG"
+SPDX-License-Identifier = "LicenseRef-alfaview-brand"

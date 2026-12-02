@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The profile of the API key's user and its company.
 import type { CallApi } from '../alfaview/client.ts';
 import { invalidResponse } from '../alfaview/errors.ts';

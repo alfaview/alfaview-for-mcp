@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // find_group_links, create_group_link, update_group_link and delete_group_link through an MCP SDK
 // client.
 import assert from 'node:assert/strict';

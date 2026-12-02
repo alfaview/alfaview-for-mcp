@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The Claude Code plugin of this package: the marketplace, the manifest, the files that the plugin
 // installs and the setup pages that name the plugin. The plugin runs the published server, so its
 // values must agree with the server.
@@ -474,8 +477,8 @@ describe('the docs of the plugin', () => {
     for (const name of rules) assert.ok(tools.has(name), name);
   });
 
-  it('docs/agent-setup.md and the README of the plugin give the install commands', () => {
-    for (const file of ['docs/agent-setup.md', `${PLUGIN_DIR}/README.md`]) {
+  it('the README, docs/agent-setup.md and the README of the plugin give the install commands', () => {
+    for (const file of ['README.md', 'docs/agent-setup.md', `${PLUGIN_DIR}/README.md`]) {
       const text = readText(file);
       for (const command of installCommands()) assert.ok(text.includes(command), `${file}: ${command}`);
     }

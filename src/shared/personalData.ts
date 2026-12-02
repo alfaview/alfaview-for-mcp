@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The option Personal data. Include, the default, gives every value. Leave out sets to `null` the
  * names, email addresses and other personal fields of a user, and the texts that people write

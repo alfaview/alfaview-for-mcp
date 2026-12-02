@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // A passcode is a credential. Only get_room with includePasscode and regenerate_room_passcode
 // return it.
 import type { CallApi } from '../alfaview/client.ts';

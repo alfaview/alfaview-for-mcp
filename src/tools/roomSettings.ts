@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The room settings tools of the level `manage`. update_room_settings saves its parts one after
 // another, in the order of PARTS, so each error says what is saved. Neither tool emails anyone.
 import * as z from 'zod';

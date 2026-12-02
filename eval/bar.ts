@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The acceptance bar of a change of the server: `--compare <baseline> <after> --bar` scores items
 // 1 to 6 for each model and item 7 for Haiku. The rules follow "The acceptance bar" of README.md,
 // so a change of an item there needs the same change here.

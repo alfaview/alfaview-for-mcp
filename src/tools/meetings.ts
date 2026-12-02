@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The meeting tools. Meetings belong to the API key's user. Below the access level `manage`,
 // update_meeting and cancel_meeting refuse an externally managed meeting, because the system that
 // manages it can overwrite a change.

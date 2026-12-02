@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // find_meetings, get_meeting, create_meeting, update_meeting and cancel_meeting through an MCP SDK
 // client.
 import assert from 'node:assert/strict';

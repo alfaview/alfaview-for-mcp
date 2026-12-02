@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // get_room_settings and update_room_settings through an MCP SDK client.
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * What the readers and checks need from the platform that runs them. The caller builds one value
  * and passes it to each factory, such as createInputReaders.

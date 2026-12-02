@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The group link tools of the level `manage`. At every level, the three writes refuse a meeting
 // room, whose group links give the meeting its join URLs. create_group_link and update_group_link
 // also refuse a permission group with admin. alfaview sends no email for a group link.

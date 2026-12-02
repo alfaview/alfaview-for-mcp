@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The errors of the server: ToolError, whose message goes to the model, the texts of alfaview error
 // answers, and the handling of a write whose outcome is unknown.
 import { STATUS_CODES } from 'node:http';

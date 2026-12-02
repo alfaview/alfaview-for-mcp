@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The entry of the eval: `npm run eval -- [options]` (README.md of this folder).
 //
 // The fake API of the tests (test/fake-api/server.ts) imports test/helpers/spec.ts, which registers

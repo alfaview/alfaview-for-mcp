@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * The file sharing settings and storage limits of a room. alfaview answers no 404 for them: a read
  * of a room that does not exist gives defaults, and a write stores settings for it. So a caller

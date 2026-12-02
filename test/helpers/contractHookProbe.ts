@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // A test file that contractCheck.test.ts runs in a child process. Its one test keeps a contract
 // problem that no fake owns, so only the root hooks of spec.ts can report it. Its name does not
 // end in .test.ts, so the test run of the package does not start it.

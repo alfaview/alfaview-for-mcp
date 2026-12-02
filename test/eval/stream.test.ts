@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The reader of the stream of `claude -p --output-format stream-json` (eval/stream.ts). The events
 // have the form that Claude Code 2.1.312 writes, and those of the arms plain and skill the form of
 // 2.1.332, cut down to the fields that the eval reads.

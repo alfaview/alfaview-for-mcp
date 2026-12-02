@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The byte budget of the list results: with long values, the JSON of a result stays at or below
 // DEFAULT_RESULT_BYTES at the default limits and MAX_RESULT_BYTES at the maximum limits. A change
 // of a shape or a limit that breaks a budget changes the limit, not the budget.

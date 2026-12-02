@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Tests of the server as an MCP client sees it: its information, its instructions, the tools of
 // each access level, and both eras of the protocol through the factory of serveStdio.
 import assert from 'node:assert/strict';

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The isolation of each run of the model eval (eval/runner.ts): the arguments and the environment
 // of claude, the settings of the run, and what the runner reads from the debug log.
 import assert from 'node:assert/strict';

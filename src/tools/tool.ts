@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The tool definitions of the server, the wrapper that runs every tool call, and the parameters
 // and result helpers that the tools share. The wrapper turns each error into a message for the
 // model and removes the personal values that the option Personal data leaves out.

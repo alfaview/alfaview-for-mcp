@@ -1,6 +1,6 @@
 {
   "name": "alfaview-mcp",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "The plugin runs the alfaview MCP server and adds a skill for the tasks of an alfaview company.",
   "author": {
     "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
@@ -55,7 +55,7 @@
   "mcpServers": {
     "alfaview": {
       "command": "npx",
-      "args": ["-y", "@alfaview-integrations/alfaview-for-mcp@0.4.0"],
+      "args": ["-y", "@alfaview-integrations/alfaview-for-mcp@0.5.0"],
       "env": {
         "ALFAVIEW_COMPANY_ID": "${user_config.company_id}",
         "ALFAVIEW_CLIENT_ID": "${user_config.client_id}",

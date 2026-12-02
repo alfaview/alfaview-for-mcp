@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // A clock that a test moves by hand, for code that takes the time from a `now` function.
 
 export type TestClock = { now: () => number; advance(milliseconds: number): void };

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The messages of the date and time parser (src/shared/dateTime.ts) for a parameter name, as the
 // tool tests expect them. The vectors in test/vectors/date-time.json pin every message with the
 // label Start.

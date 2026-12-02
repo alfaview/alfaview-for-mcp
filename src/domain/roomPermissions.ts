@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The room permissions of users: what one user may do in one room, such as Join or Admin.
 import type { CallApi } from '../alfaview/client.ts';
 import { invalidResponse, ToolError } from '../alfaview/errors.ts';

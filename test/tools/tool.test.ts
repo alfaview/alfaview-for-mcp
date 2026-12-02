@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The wrapper that runs every tool call, the shared parameters and the result helpers.
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';

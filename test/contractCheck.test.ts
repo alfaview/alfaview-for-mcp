@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Tests of the spec contract check of helpers/spec.ts, which compares each faked request with the
 // alfaview API spec.
 import assert from 'node:assert/strict';

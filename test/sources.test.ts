@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The MCP client reads the server's standard output as protocol messages, so nothing in src/ may
 // write to it.
 import assert from 'node:assert/strict';

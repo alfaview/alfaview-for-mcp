@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The guest link tools: find_guest_links, create_guest_links, update_guest_link,
 // delete_guest_link and delete_expired_guest_links.
 import * as z from 'zod';

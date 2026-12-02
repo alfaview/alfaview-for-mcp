@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The 422 answers of `GET /v2/stats` that no test of a tool reaches: the MCP server refuses such a
 // range before the request. The spec of the API (spec/openapi-v2.json) lists the cases.
 import assert from 'node:assert/strict';

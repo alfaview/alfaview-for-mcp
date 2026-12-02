@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The modules of src/shared work in the server: they load with their .ts imports, compile with the
 // server's compiler, and give a ToolError through the MCP platform.
 import assert from 'node:assert/strict';

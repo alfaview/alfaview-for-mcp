@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The checks of the eval tasks. A check reads the outcome of a run: the state of the fake API
 // before and after the run, the requests that reached it, the questions of the server to the
 // person, and the final text of the agent. A check never names a tool, so the checks stay true

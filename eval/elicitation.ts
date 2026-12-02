@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The person's answers to the server's questions (MCP elicitation). Claude Code tells the server
 // that it can ask the person, but in `claude -p` nobody can answer, and Claude Code answers
 // cancel. So each run gets an Elicitation hook (elicitation-hook.ts) that accepts a question that

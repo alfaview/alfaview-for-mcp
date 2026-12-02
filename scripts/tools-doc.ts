@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Writes docs/tools.md, the reference of the tools, from the tool definitions of the server: the
 // name, the title, the description, the annotations and the parameters of each tool, under the
 // lowest access level that has it. Run `npm run docs:tools` after a change of a tool.

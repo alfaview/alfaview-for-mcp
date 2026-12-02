@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Rules that turn the attendance sessions of an alfaview room into summaries, visits, attendees
  * and attendance reports. The rules are pure functions and send no request.

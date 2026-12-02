@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Group links. A group link is one link that many people share. People who join with it get a
  * random user ID, so attendance data cannot match them to a person.

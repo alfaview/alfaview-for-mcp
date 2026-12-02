@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Tool definitions on a real McpServer, called by an SDK client over the in-memory transport with
 // a real AlfaviewClient on a fake fetch, so the tool tests see what an MCP client sees. They run on
 // the 2025 era of the protocol, and `connectModern` pins a client to revision 2026-07-28.

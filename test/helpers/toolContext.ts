@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The parts of a tool context for a test that calls `run` without the wrapper, such as a test of a
 // cancel, and the output of such a call.
 import assert from 'node:assert/strict';

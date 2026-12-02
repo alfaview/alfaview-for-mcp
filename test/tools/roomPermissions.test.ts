@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // find_room_permissions, add_room_permission, update_room_permission and remove_room_permission
 // through an MCP SDK client.
 import assert from 'node:assert/strict';

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // create_breakout_room, update_breakout_room and delete_breakout_room through an MCP SDK client.
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';

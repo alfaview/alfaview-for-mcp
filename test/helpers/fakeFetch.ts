@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // A fake fetch for the unit tests: it answers the expected requests in order and refuses every
 // other request, so no test reaches the network. It checks each request against
 // spec/openapi-v2.json (spec.ts), unless its expected entry opts out.

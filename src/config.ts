@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The configuration of the server. It is read and checked once at start, from the environment that
 // the MCP client gives the server, and every problem is reported together.
 import {

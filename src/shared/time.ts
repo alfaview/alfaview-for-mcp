@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Timestamps from the API and time zone names. Nothing here reads the time zone of the process:
  * the time zone of the platform comes in as a value.

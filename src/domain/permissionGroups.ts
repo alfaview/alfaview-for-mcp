@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Permission groups of the company (`GET /v2/permission-groups`). Guest links and group links
 // refer to them by ID, and add_room_permission takes the permissions of one. Companies can rename
 // the default groups, so the group named Guest is only a fallback when the input names none.

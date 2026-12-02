@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Meetings belong to the alfaview user who owns the API key: `GET /v2/meetings` lists only that
 // user's meetings, and only that user can read, change or cancel them.
 import type { CallApi } from '../alfaview/client.ts';

@@ -1,0 +1,107 @@
+{
+  "manifest_version": "0.3",
+  "name": "alfaview-for-mcp",
+  "display_name": "alfaview",
+  "version": "0.5.0",
+  "description": "A Model Context Protocol (MCP) server for alfaview rooms, guest links, meetings and attendance.",
+  "author": {
+    "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+    "email": "support@alfaview.com",
+    "url": "https://www.alfaview.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alfaview/alfaview-for-mcp.git"
+  },
+  "homepage": "https://github.com/alfaview/alfaview-for-mcp#readme",
+  "documentation": "https://github.com/alfaview/alfaview-for-mcp/blob/main/docs/clients.md",
+  "support": "https://github.com/alfaview/alfaview-for-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "dist/main.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/dist/main.js"],
+      "env": {
+        "ALFAVIEW_COMPANY_ID": "${user_config.company_id}",
+        "ALFAVIEW_CLIENT_ID": "${user_config.client_id}",
+        "ALFAVIEW_API_KEY": "${user_config.api_key}",
+        "ALFAVIEW_ACCESS_LEVEL": "${user_config.access_level}",
+        "ALFAVIEW_PERSONAL_DATA": "${user_config.personal_data}",
+        "ALFAVIEW_TIME_ZONE": "${user_config.time_zone}",
+        "ALFAVIEW_TOOLS": "",
+        "ALFAVIEW_API_BASE_URL": "",
+        "ALFAVIEW_DANGEROUSLY_ALLOW_FULL_ACCESS": ""
+      }
+    }
+  },
+  "tools": [
+    { "name": "find_rooms", "description": "Find rooms" },
+    { "name": "get_room", "description": "Get a room" },
+    { "name": "regenerate_room_passcode", "description": "Regenerate a room passcode" },
+    { "name": "find_guest_links", "description": "Find guest links" },
+    { "name": "create_guest_links", "description": "Create guest links" },
+    { "name": "update_guest_link", "description": "Update a guest link" },
+    { "name": "delete_guest_link", "description": "Delete a guest link" },
+    { "name": "delete_expired_guest_links", "description": "Delete expired guest links" },
+    { "name": "find_meetings", "description": "Find meetings" },
+    { "name": "get_meeting", "description": "Get a meeting" },
+    { "name": "create_meeting", "description": "Create a meeting" },
+    { "name": "update_meeting", "description": "Update a meeting" },
+    { "name": "cancel_meeting", "description": "Cancel a meeting" },
+    { "name": "find_room_participants", "description": "Find the people in a room" },
+    { "name": "get_room_attendance", "description": "Get the attendance of a room" },
+    { "name": "get_guest_link_attendance", "description": "Get the attendance of a guest link" },
+    { "name": "get_company_statistics", "description": "Get company statistics" }
+  ],
+  "tools_generated": true,
+  "keywords": ["alfaview", "mcp", "mcp-server", "model-context-protocol", "video-conferencing", "ai-agents"],
+  "license": "MIT",
+  "privacy_policies": ["https://alfaview.com/en/privacy/"],
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "node": ">=22"
+    }
+  },
+  "user_config": {
+    "company_id": {
+      "type": "string",
+      "title": "Company ID",
+      "description": "The ID of your alfaview company. It comes with the API key. The administration interface of alfaview shows it as the account ID.",
+      "required": true
+    },
+    "client_id": {
+      "type": "string",
+      "title": "Client ID",
+      "description": "The alias of the API key, also called client ID. It comes with the key.",
+      "required": true
+    },
+    "api_key": {
+      "type": "string",
+      "title": "API key",
+      "description": "Your alfaview API key. The administration interface of alfaview shows it as the code.",
+      "required": true,
+      "sensitive": true
+    },
+    "access_level": {
+      "type": "string",
+      "title": "Access level",
+      "description": "The tools that the server offers. Enter read, standard or manage, in lowercase.",
+      "default": "standard"
+    },
+    "personal_data": {
+      "type": "string",
+      "title": "Personal data",
+      "description": "Enter include or omit, in lowercase. With include, the results give every value. With omit, they leave out names, email addresses and the texts that people write about a meeting or a booking.",
+      "default": "include"
+    },
+    "time_zone": {
+      "type": "string",
+      "title": "Time zone",
+      "description": "The time zone of the times, the meetings and the emails, as an IANA name such as America/New_York. Empty: Europe/Berlin, also on a computer in another time zone.",
+      "default": ""
+    }
+  }
+}

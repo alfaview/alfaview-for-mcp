@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Each output time has the offset of its time zone and no fraction of a second.
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The access levels of the server. ALFAVIEW_ACCESS_LEVEL sets the level of a server entry, and a
 // server registers the tools of its level and of the levels before it. `read` has only tools that
 // read, and `full` adds the deletes of rooms and users and the tools that change who has access.

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The names and numbers that README.md and the pages of docs/ give for the configuration and the
 // tools: each environment variable is one that the server reads, each tool name is a tool of the
 // server, and each number of tools of a level is the number that the server registers. The raw URL

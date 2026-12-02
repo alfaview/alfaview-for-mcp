@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The participant fixture holds, at NOW:
 // - Jane, the guest of the guest link fixture, in a waiting room of her own. Her visit started at
 //   08:52:40 and continues after a reconnect at 08:54. She also visited the day before.

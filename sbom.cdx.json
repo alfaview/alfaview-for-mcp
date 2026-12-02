@@ -1,0 +1,4952 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:e397beb8-2b9e-4db4-aecf-1145797f3c0b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T08:31:16.035Z",
+    "manufacturer": {
+      "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+      "url": [
+        "https://www.alfaview.com"
+      ],
+      "contact": [
+        {
+          "email": "security@alfaview.com"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:npm/%40alfaview-integrations/alfaview-for-mcp@0.5.0",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "group": "@alfaview-integrations",
+      "name": "alfaview-for-mcp",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:npm/%40alfaview-integrations/alfaview-for-mcp@0.5.0",
+      "externalReferences": [
+        {
+          "type": "source-distribution",
+          "url": "https://github.com/alfaview/alfaview-for-mcp.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@alfaview-integrations/alfaview-for-mcp/-/alfaview-for-mcp-0.5.0.tgz"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "file:CHANGELOG.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "CHANGELOG.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "CHANGELOG.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2380b8958f44f71846d4c7d6b24de3d5ca9ad8dc0939c62f3c1533767c77e05833a17c2f772729640ce47f50ab9449adda3bc7d44cbeeff94e60d9d87f780882"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "CHANGELOG.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:LICENSE",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "LICENSE",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "LICENSE",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "57f2d52b1dee1d850e08e2b82bcb170f1bb814d3f66214cd35c9be4d5fd03aa893c8a690c86faf0ae0bdd37d9bd9f39e43023b5d0ab8dfa201d637d8b3c60ff0"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "LICENSE"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:README.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "README.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "README.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "97b7ae8f76e89538287ed9856d370ab7abcfe956e08aae297b770efe6f4d973d2e2d9c5bf4c4cbd792c04c388999ad517140cf08b25dc57edae2c92e2210d5a0"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "README.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:TRADEMARKS.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "TRADEMARKS.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "TRADEMARKS.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "91f924ae337d91a61714a72c8ba17e0204594821a2c364830cadc0f310cf58ac70ebbd322ed233916a28e9ed3ddb9884325cad2638f9ef0fba933595195a89a1"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "TRADEMARKS.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/alfaview/client.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "client.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/alfaview/client.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9787f9b0c9f7c610eb929a7276314aee63cddb3a68fe71b923e1250c909f89dbbc007812b93e5b5cec01869d476ebcb3dfa53d5b43c7f876104c14e66e5e6343"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "client.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/alfaview/errors.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "errors.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/alfaview/errors.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "65519fe04626619f5d8366f7401bc59881e75bc148ff7a1aa5a60ccc3c4ddd7240b2902e805a7ed61ec7843044f20024ced5c250a70f0b2f3c445619fdfd8aae"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "errors.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/alfaview/pagination.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "pagination.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/alfaview/pagination.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "20bf47bfea931076948cde1534d203900aa382c663bba1dcbc31e2791d7240d94580a41216919d10d8d5c8f401874e3c8acf7408ebff36ec089dc08d37ccee09"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "pagination.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/config.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "config.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/config.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "080d9c62f4ac03566580feb18b5abe85f9f5a5f7ac2ce582ec1b9717df570396e78c5bb62f09602f042db0a8fca499e410c1e19392c6e808e5edf3e67b674ac2"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "config.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/account.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "account.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/account.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "40c02f4963b1abf931bfc71f82d2e81d76cf069c2dbc527443efac9d539dd665647675c17d531ba4d79c7fa3711661029351e99ce74ad2c294071b911ce15a84"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "account.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/attendance.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "attendance.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/attendance.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "89f664e1ee8232955a5723386dd9c9bd9f5ac7f8fd9bf05f89bb4ef64bdd0d72721d4f79de71c1e039b2e5ef8fd60f9e261ce838696dff1588f9118cdc3c64c9"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "attendance.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/groupLinks.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "groupLinks.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/groupLinks.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "fbae54d5137dd5d0cdb068ce0349de6f92c57748a91de5be560bbe0a2b80430a5f574f997db9ab787cc7d3d55486254bea40b4428502358f5df60105f16a74de"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "groupLinks.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/guestLinks.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "guestLinks.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/guestLinks.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cc0f994e25a1ae458ea0bd929a1ee5ba7a56ecfd60d8d1f845e4187c52b363ee03f7967a34a1f6f4392b73955ba231858738c09f99707ecaf83cf81c93ce765e"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "guestLinks.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/meetings.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "meetings.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/meetings.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "786c4a1ca49deda54afa2b63b8cf86a8f5e7c9dfa26965509942476a3ae0f98a106e2d70e3a5cb3786aa881601d50fff827a0926610584c20daafe315b87df7c"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "meetings.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/participants.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "participants.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/participants.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a1a5511bd1ac11723d89fed80880d4d6fdda5ff4f645c99b13dc4a249b61f4a9b8454163012f90beff0065fbd36e05706932f48e01acb0e667b829d24e5958b3"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "participants.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/passcode.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "passcode.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/passcode.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "7585c4f4462a65ea164e46de3a6faefb76679b7b1198cf107c6fc17503bbe5fa75cf72ba26b8016bb0772409de61320024f654c12d24eb0e1d88ffbc3b43367a"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "passcode.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/permissionGroups.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "permissionGroups.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/permissionGroups.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "356e74c51cffdc9d044a6477e09379a9d74fc239edb614b4c2392b145d2d2b5cfaa424c1011348aa67eb320859c17ec5886cace31ab777dea49f73bca087b2c1"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "permissionGroups.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/roomPermissions.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "roomPermissions.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/roomPermissions.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "6f8f1b8c305cc3ef6fd430328ae4c4123ab3ff7f2e13969be4d0f0e5bb83df834dca72613c70656f10898d623ac3eaec5cf17ed7ed193f5cf5d1f67edb16b978"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "roomPermissions.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/roomSettings.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "roomSettings.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/roomSettings.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bc476bf14bbf973d8f210972a0b56e6962b0479219c2c1768fbdce9d6da2cbe08b82b6ad266da66bb89f8dff24826f59e5e3f3532ebff39d7caa503780c076d4"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "roomSettings.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/rooms.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "rooms.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/rooms.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "7e7bd2107d9d2ad7eac1d39024ebb60ec957f6403c5ff22b4089fde01d34f9afd703a2dba4293a9a2b4cbc25b8965f6b70ff5572a9ee7ecb4d71e03c7b63fbcc"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "rooms.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/statistics.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "statistics.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/statistics.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d6ed6380e0ca4f7c699b9098a3c3323094a45092fcc4b229b446860c708df81d6ce02fb09679b617dfd53cbedb4efb00781eba6c62c726fe84e46a82cc4b6cad"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "statistics.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/domain/users.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "users.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/domain/users.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "990f82a640fb56c3ac2738725411258ef078f33e0da764ced626742d5581e37d2ab02efbee617efef3c409026d73cad1701344323bdb7b545f6021d7b1847a70"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "users.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/levels.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "levels.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/levels.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "db246823c07f198d7f6af4ceeca3595dc05e183032b6ef995aec5ab37207d65c11c75792aef8febe894da99f015c57e25eef66f818be21f88149f8a81c7bb63d"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "levels.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/log.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "log.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/log.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b0bd8f9b3404596737c4fd8106cb995364d9d8bc49cfae8067fb347877d150de3addce869bbc3d1e981442fa47e35297ce4fd31a16698fddb6df69e2d1820164"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "log.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/main.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "main.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/main.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "de64157227118d1e7a57fddf81f0ac6bc511bfaf243d18f661057339c87cfef623c94c08f026fabd2b36745d0f7f9ea6a0ab0985492ea25ae28224ecf13457cb"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "main.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/platform.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "platform.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/platform.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cee3f5277da537480c7a15f39776a6b3ea4d0b00571c31729406dc9486d7b0f631a2c336a4787dfaa9058bdb20cd8ea39105d4775a31586b9519f32b0dfa8627"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "platform.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/server.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "server.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/server.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d8e5d1ae0e7ec206302c7e35933e4e98ed6bdded2f1beda2a435edc95bbe5a6835a18f486dd1b64b3fb1bcb36885772476796bf1d0f4170275a86b3eb36ae09d"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "server.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/apiErrors.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "apiErrors.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/apiErrors.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1675b1bf37baa3c2387e644765c1237cb321f877a29941bb3d16210b0a8e43727d7085f7322a96fa548fde752a4b34eac916b90282d3ce67d4d975f064f12ffb"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "apiErrors.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/apiHosts.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "apiHosts.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/apiHosts.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "198a0b05af3c1d434b43f40f120579c66956a8aca5d04eac383ffd3620562ca979bf72449ce8147988d792bc273fb3c7ac579fe57fad312bbe91ef00cd993eb5"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "apiHosts.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/attendance.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "attendance.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/attendance.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "70105e136a18b63007022e92b9a5e91e9cfccd5c210e76658e4b6eb9da074ddc3d74ce87c592d12fb3bd614d1e14de2e3fa3805033bb6a0ad048aef9d1e7109a"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "attendance.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/dateTime.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "dateTime.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/dateTime.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bd04b92ec4300b0accb6a9ffefd5c5873278c25f32f6b170b2951679c439650e0c2d7e100408d7780e804bd66e0f71eb9e5e460879c6b04675e5770a5c42fab0"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "dateTime.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/fileSharing.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "fileSharing.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/fileSharing.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "18d4b8c6f76c900b497f107c78aa81b8eea0051d0dbf26d8647c33f977646da76ca5dc349e10faa182b89d3fa2db471227c4b837b7772f56510e6d1287190e94"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "fileSharing.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/groupLinks.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "groupLinks.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/groupLinks.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bd7bf72a4e25fca0757b89c204e10837680f7688b5c4a9087f3695df7e67367c13de68fcb209d969759913f3a9b43bb4d95bc549fd347c993da2093471b8bf76"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "groupLinks.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/guestLinks.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "guestLinks.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/guestLinks.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "450c3ea584e52ad0c7b27f9d8837f4ae9113b275c40bb256a74a34135b2463c8d46c9b56c006c67d67ceedb6eaa1d8b5c2558c3b91bf26b9546e611638c99b6d"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "guestLinks.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/guestUserId.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "guestUserId.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/guestUserId.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "fbd95f7bf1b0c336d56fad86ce59d8b94b7886ca3f8e8a2f63f14a5c359fc090011b1c62b38747791831e58dde7fcd766047634e68d248b381c8ef34b74c0e6a"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "guestUserId.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/inputs.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "inputs.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/inputs.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "858e4153a20a863be59ed89b88f29c4314d04b28f8ac38df4611da9d16f6ab195ac2c08c492d7af90934f6608ec7f7a19038372077bd948e3bf14a2eb854bcc0"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "inputs.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/languages.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "languages.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/languages.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3287b294b8ef875c8b7ab5c468319ed022c375d8705acae2733c9d8e0246a1a41ea88674dea33b7f7e141552380b4d155d9c8430baea2cd83ddbe5c33555503e"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "languages.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/meetings.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "meetings.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/meetings.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e1e807e340ba75e663ff268b2483da22b223e1713f96080123847fee1ef0fa5a4c0e1be4ae411bf534091ee0ed63f9a90963c4c73accb37c18b62a9103266045"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "meetings.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/outputValues.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "outputValues.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/outputValues.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "553a2db4863ce23875c5fa8910992274354a60aec7847a9452c355543cd2e2f5d6403991d7a8a8addc8baf02dc433fc8e94f4110506085bd13e7576ed3b272c5"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "outputValues.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/pagination.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "pagination.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/pagination.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e7b9781e2183252d3a3824ae0d2f3680f37fb484ef55869f47e296a3601319c8c07870b15949ed366857369039a18ded93ac16b8f947faf598588122b0ef17c5"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "pagination.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/participants.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "participants.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/participants.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "ed7a7b27c25f0eaf2c991701b3c8de6382b56e966fa9b68ed2012e42f9c1d80d038001af334efc88fc94f4d3c335161cc6bba014473ad30ec7a9c872784cef3c"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "participants.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/passcode.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "passcode.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/passcode.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3d7925c97022132687c33931dc6dac2b9dbf4468e2787cbe372c2e3b5eb596896003aa001f43980da6396b300d73f91cbc320be9885acb43701d0dee84d60113"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "passcode.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/permissionGroups.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "permissionGroups.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/permissionGroups.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "caf072ac9063b403d3b1598367a63cf653b32dbc7c3cf4fa3b1012b2e4201abab3a01dd243a7dd6b2c4c9b3a2ae01ce8fa8fd742eb7c254493d37b2a0221b9da"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "permissionGroups.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/personalData.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "personalData.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/personalData.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "37282b34d593efe541f6d692425f7842535821e833b2b7a352570ca51e297a8487e8f588101c3a9341dc68da80aaa66177ee1a93d419ece198237f117952debb"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "personalData.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/platform.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "platform.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/platform.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cb9b322317d6142e9194948d7598bcdbbde66cfb89f2a5a0f1b5462b5b476d3e880890f4c79684d82b11c017c42ab18069634c3d35fc2db928ee631daa48e4bc"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "platform.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/polling.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "polling.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/polling.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "6ec74c9a7edbc89f187d009865702e25b1f2feca4000d183985dee4c25c8cab4de5c0e6c2f0cc63e11c022418e19375938cdcd0e834befc17d8a08bb1f494ac2"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "polling.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/rooms.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "rooms.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/rooms.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "18ccab9fa23281c9daf61011403ab6f3a836eabd644ce6f05505c251190f36f46de4fb85a7ac42e26927f024058f44623dee1debbe23b4b8667197d1952d0784"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "rooms.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/statistics.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "statistics.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/statistics.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "85781f2928be092614ffcd545db90a66969323b1b54028162e43e2e7a8c9f06c334f584217ba6aa2b5e059b745eb4329df957c4382f4c5ad1611dce71056ec49"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "statistics.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/time.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "time.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/time.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b2b2b77b5febfeb8ada946f52ff66feb1623d0e75144bc8d5f15e26a165e5de97afc67ccca83ae5185ec731b8bd41efb78e74cee4579a2a9fc888369127b889d"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "time.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/shared/users.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "users.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/shared/users.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "18efb9f9b6bae4ef43ffe50771b1623d8a421db73ab08d5d2fe3d8bf63006c04e1b1871c93e6cc18284b8e66a3492dd6c59ded641cc01e3c4c1a9688963fa2a6"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "users.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/account.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "account.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/account.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9e0e391bca49ee0ff33be7c79c326222a0d40a5e54218b0e969503b1221f9e0034f361b949fbaaceb8614b6fb2dc22048db43367226ee4b73486b25f9bcdd4c5"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "account.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/attendance.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "attendance.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/attendance.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b8b8077e8593776ddb45d14e975d2a1a6b2c69d17ae8ef69f8723fbf6068ceb97bde98bb1721b0c32229ddf4d8475e0199568ca0e1c4bf8cc5dd87b0e5ee5468"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "attendance.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/breakoutRooms.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "breakoutRooms.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/breakoutRooms.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9515eabf2a3c9401b85604a2d095bf1b688e94b7793e76cf2db5744f887477ed3f6927e937d18e573619890b9dab4f45fba6c96577afacd406f3ad04f4ec408a"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "breakoutRooms.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/confirmation.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "confirmation.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/confirmation.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "ab7b80dab296ef1eff09e0b3e2679a6c77edc96b4c74ef53b7323f3e7c1795a6fa650ece7ed735a9c4345c950e877726cd00ee78e9d5ee03124ad1c721606480"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "confirmation.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/groupLinks.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "groupLinks.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/groupLinks.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "710a719ed972f89dcc6c3bfc810945e8d4cddd1bab684adc50fc279539f2a0dd2af09895e00479c98a6657e241f8758258b4f76e4c47257edbb70e7aa31bcfb8"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "groupLinks.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/guestLinks.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "guestLinks.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/guestLinks.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a1810ca16628f306b1f72f1505c6744aa00e64da7b455c0d468a422ade095efb7a2b177321d5669e8a3dd5601b4f11805c0685df0034e5cdd75106e2b858cd04"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "guestLinks.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/meetings.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "meetings.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/meetings.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "62719fabb914480b06aa9fc0f01fd91505614b380f69fcc0faf544a707c5d4f9544f48a554f92c231d4c3ff15af47065b423ef5247bda1cda204044e1e9ace7b"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "meetings.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/outputs.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "outputs.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/outputs.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1144cce48a7c920585415de5097c9e4eca52adad06d34a5da7c1f47538ed0d324fb895a90dfb5a9cd2cfc720f238fcf4ae604c1c5c76cc843ba2ad477c5113b4"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "outputs.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/participants.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "participants.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/participants.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b405ea479dd211040fea54c3058268f481dd9e98dc9b232286993709b66899f56a5224f6a6aac18e25ab78da1071cfddaab036184b9a3ce75bb2709aa9297bb1"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "participants.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/roomPermissions.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "roomPermissions.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/roomPermissions.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a3d6a24d4fd43dcb2b30501a5c5dff64a7ec028468a472a21ef5cd6e1892ba5845e393f82fb1638c2d83a9e9063561011b872faa2118ee56d7b2f4c05584d259"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "roomPermissions.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/roomSettings.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "roomSettings.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/roomSettings.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "952c5f97ff106f70d2282a0b48263ab0f38acdb6b4c440ce141cf2c49cc93db8b2071063c33b6f151ae801d20a27c6360cef6dfd837e6401d980030fa5baea97"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "roomSettings.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/rooms.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "rooms.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/rooms.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c67b6af73c45c427268df4e52412f22cd48e6235ca46c8c6b4395f919196d8f40a7c84d7a6b2137eef042777d9d4339030ef539196184f13f177f6e697ef2f6f"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "rooms.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/statistics.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "statistics.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/statistics.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "700cd4c196cc2ceefc134f1fa996c534894732526fe6472a762f7c7567867add0f97b4823ea192832a629c999c4552769ff8e956761dcecdf409fd4f85ed6443"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "statistics.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/tool.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "tool.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/tool.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "4dd973153bc1f8e29fb9138d3ef50d75e8d7d59ecd2d2bd7cc9844d74b207bf03ccb6f8ea7252a12e5f1318d9bd60ed1f8cdb338d3527d964a32f0928745eeb5"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "tool.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/tools/users.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "users.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/tools/users.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "767718210ecb86d077699d1d0bcb01432d546601357e6d643c85c0c93362598673d3e6fdac17b4b10a59d67df9705e5e89c73c5a919620ef8897ef5fc177f331"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "users.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/values/inputs.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "inputs.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/values/inputs.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bb1954d820c398a4962b1f0175d95e6085b57f4cd98f6145e952c1e89f428a19a60e4b45e12f2a09d154a0f768aaa71124f612ef1327e03062b46b64864fb301"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "inputs.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:dist/values/time.js",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "time.js",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "dist/values/time.js",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bdb4c0103428a950369f9fbd7b50fb28185389510ab5ff35818b7d044aac74d5b8feef3aabe72d2c9dec07886915ee359f0d917ae754cbc3285b42f562985dd8"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "time.js"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/access-levels.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "access-levels.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/access-levels.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "33cd8059a98edd8e42416f993d7d169661872d46ea8f5218e44cd4845fadc46a8dbd9c8ba9b19a8d46f9534f7b6d5b0787335b5251934411eeec1838dc5eb2d6"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "access-levels.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/agent-setup.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "agent-setup.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/agent-setup.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9608e6d4896389b733f63257a6c9b6fac0ce27be4c5958c69dbcfeb680ee4bbd59ccbfe75e3a7088d268bb19e8ef10dd97b6fb9a1d87664bf4ddedfb62293139"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "agent-setup.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/clients.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "clients.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/clients.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2defc8f887ad30790b4635aecef6a98215dc833f5154061d452a0e8ae527bf566e51eec9dc8e4cb5d84af20963597c121d88ab657b251b718ff589ddae9a59f7"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "clients.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/configuration.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "configuration.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/configuration.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "0a736cb59bea3f60a30d1410739d8212808f075675ba35d01698425fc0b76000e5e467f2c0ab4474d90486fc037ec52c0a3fb3276e454816970c33b7701e4f74"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "configuration.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/data-protection.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "data-protection.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/data-protection.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e2c36ca27f43787de7020f4d4f8c49e5a81b9d30d57b562bfa7d875cd498547619ead3020e0b6d23854a6f4823b6d260fa514b11f40a1037613f21758ac949ba"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "data-protection.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/examples.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "examples.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/examples.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1d074c2af3529e60893c7e7876d928dc820e6afe74e381072e4c06857904ad60837249eaa8565e978e54ef5f7734f7be7e3a68fe5f6e33b61cb8df062b7d4919"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "examples.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/limits.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "limits.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/limits.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "fbb118767384e3d5ae31a8ddfb428ce8b188be8e2a225a06d24e4a337680f46b1542a5497099d3db194cb6bbc2713d754de3df8d9dfb1209c71d58b1319623f8"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "limits.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/tools.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "tools.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/tools.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a59482855ebaa5ab13b4ee368e827077d5987f27fbe33d4e1e2c11e50290b5e3880b6e3e43379103890817da688ff09cef1270b05d5285cd24cfb0bb176164cd"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "tools.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:docs/troubleshooting.md",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "troubleshooting.md",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "docs/troubleshooting.md",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "15b34469153e34048981a5db54034f5ad708d4f100d4446b652e86e92d3233be42c3f0014293a9a03bc509a82356a87195caec574692575a96a51d645c7af8fe"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "troubleshooting.md"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:package.json",
+      "manufacturer": {
+        "name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+        "url": [
+          "https://www.alfaview.com"
+        ],
+        "contact": [
+          {
+            "email": "security@alfaview.com"
+          }
+        ]
+      },
+      "name": "package.json",
+      "version": "0.5.0",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "package.json",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e1841a1a2a650940c27f96bdf4de9e71e1a394056e980c9a97c8bb8fb074ac6ebdf513be57877892eefbd54e6c7ed2e86769697355a77dcbf23841e1001d7150"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "package.json"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40modelcontextprotocol/server@2.4.0",
+      "manufacturer": {
+        "name": "Anthropic, PBC",
+        "url": [
+          "https://anthropic.com"
+        ]
+      },
+      "group": "@modelcontextprotocol",
+      "name": "server",
+      "version": "2.4.0",
+      "isExternal": true,
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:npm/%40modelcontextprotocol/server@2.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/zod@4.6.7",
+      "manufacturer": {
+        "name": "Colin McDonnell",
+        "contact": [
+          {
+            "email": "zod@colinhacks.com"
+          }
+        ]
+      },
+      "name": "zod",
+      "version": "4.6.7",
+      "isExternal": true,
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        },
+        {
+          "expression": "MIT",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "purl": "pkg:npm/zod@4.6.7"
+    },
+    {
+      "type": "platform",
+      "bom-ref": "cpe:2.3:a:nodejs:node.js:22.0.0:*:*:*:*:*:*:*",
+      "manufacturer": {
+        "url": [
+          "https://nodejs.org"
+        ]
+      },
+      "name": "Node.js",
+      "version": "22.0.0",
+      "isExternal": true,
+      "cpe": "cpe:2.3:a:nodejs:node.js:22.0.0:*:*:*:*:*:*:*"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/%40alfaview-integrations/alfaview-for-mcp@0.5.0",
+      "dependsOn": [
+        "file:CHANGELOG.md",
+        "file:LICENSE",
+        "file:README.md",
+        "file:TRADEMARKS.md",
+        "file:dist/alfaview/client.js",
+        "file:dist/alfaview/errors.js",
+        "file:dist/alfaview/pagination.js",
+        "file:dist/config.js",
+        "file:dist/domain/account.js",
+        "file:dist/domain/attendance.js",
+        "file:dist/domain/groupLinks.js",
+        "file:dist/domain/guestLinks.js",
+        "file:dist/domain/meetings.js",
+        "file:dist/domain/participants.js",
+        "file:dist/domain/passcode.js",
+        "file:dist/domain/permissionGroups.js",
+        "file:dist/domain/roomPermissions.js",
+        "file:dist/domain/roomSettings.js",
+        "file:dist/domain/rooms.js",
+        "file:dist/domain/statistics.js",
+        "file:dist/domain/users.js",
+        "file:dist/levels.js",
+        "file:dist/log.js",
+        "file:dist/main.js",
+        "file:dist/platform.js",
+        "file:dist/server.js",
+        "file:dist/shared/apiErrors.js",
+        "file:dist/shared/apiHosts.js",
+        "file:dist/shared/attendance.js",
+        "file:dist/shared/dateTime.js",
+        "file:dist/shared/fileSharing.js",
+        "file:dist/shared/groupLinks.js",
+        "file:dist/shared/guestLinks.js",
+        "file:dist/shared/guestUserId.js",
+        "file:dist/shared/inputs.js",
+        "file:dist/shared/languages.js",
+        "file:dist/shared/meetings.js",
+        "file:dist/shared/outputValues.js",
+        "file:dist/shared/pagination.js",
+        "file:dist/shared/participants.js",
+        "file:dist/shared/passcode.js",
+        "file:dist/shared/permissionGroups.js",
+        "file:dist/shared/personalData.js",
+        "file:dist/shared/platform.js",
+        "file:dist/shared/polling.js",
+        "file:dist/shared/rooms.js",
+        "file:dist/shared/statistics.js",
+        "file:dist/shared/time.js",
+        "file:dist/shared/users.js",
+        "file:dist/tools/account.js",
+        "file:dist/tools/attendance.js",
+        "file:dist/tools/breakoutRooms.js",
+        "file:dist/tools/confirmation.js",
+        "file:dist/tools/groupLinks.js",
+        "file:dist/tools/guestLinks.js",
+        "file:dist/tools/meetings.js",
+        "file:dist/tools/outputs.js",
+        "file:dist/tools/participants.js",
+        "file:dist/tools/roomPermissions.js",
+        "file:dist/tools/roomSettings.js",
+        "file:dist/tools/rooms.js",
+        "file:dist/tools/statistics.js",
+        "file:dist/tools/tool.js",
+        "file:dist/tools/users.js",
+        "file:dist/values/inputs.js",
+        "file:dist/values/time.js",
+        "file:docs/access-levels.md",
+        "file:docs/agent-setup.md",
+        "file:docs/clients.md",
+        "file:docs/configuration.md",
+        "file:docs/data-protection.md",
+        "file:docs/examples.md",
+        "file:docs/limits.md",
+        "file:docs/tools.md",
+        "file:docs/troubleshooting.md",
+        "file:package.json",
+        "pkg:npm/%40modelcontextprotocol/server@2.4.0",
+        "pkg:npm/zod@4.6.7",
+        "cpe:2.3:a:nodejs:node.js:22.0.0:*:*:*:*:*:*:*"
+      ]
+    },
+    {
+      "ref": "file:CHANGELOG.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:LICENSE",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:README.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:TRADEMARKS.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/alfaview/client.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/alfaview/errors.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/alfaview/pagination.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/config.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/account.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/attendance.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/groupLinks.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/guestLinks.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/meetings.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/participants.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/passcode.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/permissionGroups.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/roomPermissions.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/roomSettings.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/rooms.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/statistics.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/domain/users.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/levels.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/log.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/main.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/platform.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/server.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/apiErrors.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/apiHosts.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/attendance.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/dateTime.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/fileSharing.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/groupLinks.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/guestLinks.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/guestUserId.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/inputs.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/languages.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/meetings.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/outputValues.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/pagination.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/participants.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/passcode.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/permissionGroups.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/personalData.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/platform.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/polling.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/rooms.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/statistics.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/time.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/shared/users.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/account.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/attendance.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/breakoutRooms.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/confirmation.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/groupLinks.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/guestLinks.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/meetings.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/outputs.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/participants.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/roomPermissions.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/roomSettings.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/rooms.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/statistics.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/tool.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/tools/users.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/values/inputs.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:dist/values/time.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/access-levels.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/agent-setup.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/clients.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/configuration.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/data-protection.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/examples.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/limits.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/tools.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:docs/troubleshooting.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:package.json",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40modelcontextprotocol/server@2.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/zod@4.6.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "cpe:2.3:a:nodejs:node.js:22.0.0:*:*:*:*:*:*:*",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "complete",
+      "dependencies": [
+        "pkg:npm/%40alfaview-integrations/alfaview-for-mcp@0.5.0"
+      ]
+    },
+    {
+      "aggregate": "unknown",
+      "dependencies": [
+        "file:CHANGELOG.md",
+        "file:LICENSE",
+        "file:README.md",
+        "file:TRADEMARKS.md",
+        "file:dist/alfaview/client.js",
+        "file:dist/alfaview/errors.js",
+        "file:dist/alfaview/pagination.js",
+        "file:dist/config.js",
+        "file:dist/domain/account.js",
+        "file:dist/domain/attendance.js",
+        "file:dist/domain/groupLinks.js",
+        "file:dist/domain/guestLinks.js",
+        "file:dist/domain/meetings.js",
+        "file:dist/domain/participants.js",
+        "file:dist/domain/passcode.js",
+        "file:dist/domain/permissionGroups.js",
+        "file:dist/domain/roomPermissions.js",
+        "file:dist/domain/roomSettings.js",
+        "file:dist/domain/rooms.js",
+        "file:dist/domain/statistics.js",
+        "file:dist/domain/users.js",
+        "file:dist/levels.js",
+        "file:dist/log.js",
+        "file:dist/main.js",
+        "file:dist/platform.js",
+        "file:dist/server.js",
+        "file:dist/shared/apiErrors.js",
+        "file:dist/shared/apiHosts.js",
+        "file:dist/shared/attendance.js",
+        "file:dist/shared/dateTime.js",
+        "file:dist/shared/fileSharing.js",
+        "file:dist/shared/groupLinks.js",
+        "file:dist/shared/guestLinks.js",
+        "file:dist/shared/guestUserId.js",
+        "file:dist/shared/inputs.js",
+        "file:dist/shared/languages.js",
+        "file:dist/shared/meetings.js",
+        "file:dist/shared/outputValues.js",
+        "file:dist/shared/pagination.js",
+        "file:dist/shared/participants.js",
+        "file:dist/shared/passcode.js",
+        "file:dist/shared/permissionGroups.js",
+        "file:dist/shared/personalData.js",
+        "file:dist/shared/platform.js",
+        "file:dist/shared/polling.js",
+        "file:dist/shared/rooms.js",
+        "file:dist/shared/statistics.js",
+        "file:dist/shared/time.js",
+        "file:dist/shared/users.js",
+        "file:dist/tools/account.js",
+        "file:dist/tools/attendance.js",
+        "file:dist/tools/breakoutRooms.js",
+        "file:dist/tools/confirmation.js",
+        "file:dist/tools/groupLinks.js",
+        "file:dist/tools/guestLinks.js",
+        "file:dist/tools/meetings.js",
+        "file:dist/tools/outputs.js",
+        "file:dist/tools/participants.js",
+        "file:dist/tools/roomPermissions.js",
+        "file:dist/tools/roomSettings.js",
+        "file:dist/tools/rooms.js",
+        "file:dist/tools/statistics.js",
+        "file:dist/tools/tool.js",
+        "file:dist/tools/users.js",
+        "file:dist/values/inputs.js",
+        "file:dist/values/time.js",
+        "file:docs/access-levels.md",
+        "file:docs/agent-setup.md",
+        "file:docs/clients.md",
+        "file:docs/configuration.md",
+        "file:docs/data-protection.md",
+        "file:docs/examples.md",
+        "file:docs/limits.md",
+        "file:docs/tools.md",
+        "file:docs/troubleshooting.md",
+        "file:package.json",
+        "pkg:npm/%40modelcontextprotocol/server@2.4.0",
+        "pkg:npm/zod@4.6.7",
+        "cpe:2.3:a:nodejs:node.js:22.0.0:*:*:*:*:*:*:*"
+      ]
+    }
+  ]
+}

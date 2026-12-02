@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Guest links for the MCP tools. The API shape, the limits and the rules that do not depend on MCP
 // are in ../shared/guestLinks.ts.
 import type { CallApi } from '../alfaview/client.ts';

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Tests of the command dist/main.js, started as an MCP client starts it. The preload of spawnServer
 // sends the server's requests to a test server on 127.0.0.1 and refuses every other host.
 import assert from 'node:assert/strict';

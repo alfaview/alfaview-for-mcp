@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Reads the fixtures of alfaview answers in test/fixtures/.
 import { readFileSync } from 'node:fs';
 

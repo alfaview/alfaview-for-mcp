@@ -14,7 +14,8 @@ the levels before it.
 
 - The plugin gives one server entry, `alfaview`. Its setting Access level is `read`, `standard` or
   `manage`, and the default is `standard`. To change it, the person runs `/plugin`, opens
-  `alfaview-mcp` on the tab Installed, selects Configure options, then starts a new session.
+  `alfaview-mcp` on the tab Installed, selects Configure options, then runs `/reload-plugins` or
+  starts a new session.
 - `read`: reports that change nothing, such as the attendance of a webinar.
 - `standard`: guest links, meetings and the cleanup of guest links.
 - `manage`: rooms and their settings, breakout rooms and group links, and a view of the users and

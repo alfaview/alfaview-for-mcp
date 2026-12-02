@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /** Byte 10 of the userId of a guest, as two hex digits. */
 const GUEST_KIND = '18';
 

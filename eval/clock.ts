@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The dates and times of the eval tasks. Each run starts at its own time t0, and the fake API moves
 // its state to t0. A task names days relative to t0 in Berlin time, such as "yesterday" or "in
 // three days", and gives the date in its prompt, so that the model does not have to guess "today".

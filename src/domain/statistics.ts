@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The statistics of the company (`GET /v2/stats`): the use of its rooms and meetings per period.
 import type { CallApi } from '../alfaview/client.ts';
 import { invalidInput, invalidResponse, ToolError } from '../alfaview/errors.ts';

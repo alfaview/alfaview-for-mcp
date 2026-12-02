@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The alfaview API client of the server. It keeps one access token in memory, shares one login
 // among concurrent requests, and limits how many requests run at a time and start in a minute, so
 // that a looping agent cannot flood the account.

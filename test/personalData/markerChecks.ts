@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The checks of the marker test of the option Personal data, which compares each result with Leave
 // out against the same result with Include.
 import assert from 'node:assert/strict';

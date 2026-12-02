@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Long values and alfaview answers with many entries, for the result size test. Every entry has
 // every field that the tools return, with long values such as 40-character email addresses, so
 // the results are as large as they get with real data.

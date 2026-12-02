@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The built server over stdio against the fake alfaview API, with the flows of docs/examples.md
 // and every other tool of `standard`. The tests run in order and share the server and the state:
 // each flow starts where the one before it left off.

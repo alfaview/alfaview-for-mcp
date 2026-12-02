@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // Starts the built server the way an MCP client does, with the preload that keeps its requests on
 // 127.0.0.1. Every test that starts the server with a configuration goes through this file, so no
 // started server can reach a real host.

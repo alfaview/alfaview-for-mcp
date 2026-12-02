@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The marker test of the option Personal data for every tool of the server. Each case calls its
 // tool three times, each on a new fake company of markerState.ts: without the option, with Include
 // and with Leave out. A new tool fails the first test until it has a case.

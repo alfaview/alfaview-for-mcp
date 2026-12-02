@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The log of the server. The MCP client reads the server's standard output as protocol messages,
 // so every log line goes to stderr. A line never holds a tool argument, a result, a secret or an
 // error message: an error message can quote its input, and a thrown value can hold anything.

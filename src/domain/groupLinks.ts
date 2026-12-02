@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // A group link is one join URL that many people share, all with the rights of one permission
 // group. alfaview makes four group links in the room of each meeting, get_meeting gives their
 // join URLs, and nothing makes a deleted one again. So the writes refuse a meeting room.

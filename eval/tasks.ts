@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The tasks of the eval. A prompt never names a tool, a parameter or an API field, and a check
 // never names a tool, so the tasks stay valid when tools merge or get new names. Each run starts
 // from sampleState (test/fake-api/server.ts), whose doc comment lists what it holds.

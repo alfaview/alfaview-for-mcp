@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // One run of one task with one model: a fresh fake alfaview API on 127.0.0.1, an MCP config in a
 // temporary folder, and `claude -p` with only the alfaview server (in the arms plain and skill,
 // also the tools of a skill, see Arm). Claude Code starts the built server (dist/main.js) with the

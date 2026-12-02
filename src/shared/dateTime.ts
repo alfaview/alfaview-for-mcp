@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Reads a date and time that a user typed or mapped, and turns a local time into an instant with
  * `Intl` only. Nothing here reads the time zone of the process.

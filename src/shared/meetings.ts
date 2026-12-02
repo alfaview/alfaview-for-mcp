@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Rules for alfaview meetings: schedule limits, output mappers, list sorts and filters, and the
  * checks of the meeting fields. `GET /v2/meetings` lists the meetings that the API key's user

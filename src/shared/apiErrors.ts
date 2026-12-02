@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 /**
  * Messages and codes for alfaview error answers, read from their problem+json body. The caller
  * builds its own error from them and passes the HTTP status texts that it has.

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The question to the person before delete_room and delete_user. The tests run on the 2025 era,
 // where the SDK's shim sends elicitation/create, and on revision 2026-07-28, where the client
 // fulfills the input_required result and calls the tool again with the request state.

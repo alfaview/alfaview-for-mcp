@@ -1,0 +1,77 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.alfaview/alfaview-for-mcp",
+  "title": "alfaview",
+  "description": "A Model Context Protocol (MCP) server for alfaview rooms, guest links, meetings and attendance.",
+  "repository": {
+    "url": "https://github.com/alfaview/alfaview-for-mcp",
+    "source": "github"
+  },
+  "version": "0.5.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@alfaview-integrations/alfaview-for-mcp",
+      "version": "0.5.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ALFAVIEW_COMPANY_ID",
+          "description": "The ID of your alfaview company. The administration interface of alfaview shows it as the account ID.",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ALFAVIEW_CLIENT_ID",
+          "description": "The alias of the API key, also called client ID.",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "ALFAVIEW_API_KEY",
+          "description": "The API key. The administration interface of alfaview shows it as the code. It is a secret.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "ALFAVIEW_ACCESS_LEVEL",
+          "description": "The access level, which decides which tools the server offers. The level full needs a manual configuration with a confirmation, which this entry does not offer.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "standard",
+          "choices": ["read", "standard", "manage"]
+        },
+        {
+          "name": "ALFAVIEW_TOOLS",
+          "description": "A comma list of the tools of the access level that the server offers. Empty: all tools of the level.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "ALFAVIEW_TIME_ZONE",
+          "description": "The time zone of a time without an offset, as an IANA name such as America/New_York.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "Europe/Berlin"
+        },
+        {
+          "name": "ALFAVIEW_PERSONAL_DATA",
+          "description": "The option Personal data. With include, the results give every value. With omit, they leave out names, email addresses and the texts that people write about a meeting or a booking.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "include",
+          "choices": ["include", "omit"]
+        },
+        {
+          "name": "ALFAVIEW_API_BASE_URL",
+          "description": "The address of the alfaview API. The server takes no other host.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "https://apis.alfaview.com"
+        }
+      ]
+    }
+  ]
+}

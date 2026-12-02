@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The contract check of the tests: each fake gives it the requests that it receives, and it checks
 // them against spec/openapi-v2.json, a copy of the published alfaview API spec. Importing this
 // module registers two root hooks of node:test, which fail a test for the problems of its requests.

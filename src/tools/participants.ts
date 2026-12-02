@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The participant tool find_room_participants. It lists the people in a room and its waiting room
 // now: a snapshot that a client reads on demand, for example to check the waiting room.
 import * as z from 'zod';

@@ -26,20 +26,73 @@ server tells the assistant to set it only when you ask for an email.
 
 ## Requirements
 
-- Node.js 22 or newer on the computer of the AI assistant, with access to the npm registry.
+- Node.js 22 or newer with access to the npm registry, except for the MCP bundle of Claude Desktop.
 - An alfaview user with the company ID, the client ID and the API key of the alfaview API
   ([how to get your API credentials](https://support.alfaview.com/en/for-it-administration/advanced-configurations/generate-api-credentials/)).
   The administration interface of alfaview shows them as the account ID, the alias and the code.
   The user needs the room permissions Admin and Join in each room that the assistant works in
   ([The alfaview user and its permissions](docs/configuration.md#the-alfaview-user-and-its-permissions)).
-- An AI assistant that starts MCP servers on your computer, such as Claude Code.
+- An AI assistant that starts MCP servers on your computer, such as Claude Code or Claude Desktop.
 
 ## Quick start
 
-Add the server to Claude Code. Run these commands in bash or zsh (on Windows, in Git Bash), in the
-folder of your project, with your company ID and client ID. For all your projects, add
-`--scope user` after `alfaview`. At `read -s`, paste the API key and press Enter. The shell shows
-nothing, and the key stays out of the history file of the shell.
+Set up the server in Claude Code 2.1.271 or later (`claude --version`) with the plugin
+`alfaview-mcp`. The plugin runs the server and adds the skill `alfaview-meetings`. For the access
+level `full`, a list of tools in `ALFAVIEW_TOOLS`, an older Claude Code or a setup without plugins,
+[add the server by hand](#add-the-server-by-hand). Run these commands in your shell:
+
+```sh
+claude plugin marketplace add alfaview/alfaview-for-mcp
+claude plugin install alfaview-mcp@alfaview
+```
+
+In Claude Code, run `/plugin configure alfaview-mcp@alfaview`. Enter the company ID, the client ID
+and the API key. The other settings have defaults: the access level `standard`, the option
+Personal data `include` and the time zone, empty for Europe/Berlin. Then run `/reload-plugins`.
+Claude Code starts the server when the three required settings have a value.
+
+Claude Code keeps the API key in its credential store, not in `settings.json`. On macOS, this is
+the Keychain. On Linux and Windows, it is the file `~/.claude/.credentials.json`, which holds the
+key in plain text ([The place of the API key](docs/data-protection.md#the-place-of-the-api-key)).
+
+In another terminal, run `claude mcp list`. It shows the server `plugin:alfaview-mcp:alfaview` as
+`✔ Connected`. This does not check the API key: the server signs in to alfaview only at its first
+tool call.
+
+In the Claude Code session, ask: "Which alfaview rooms can you see?" The assistant calls
+`find_rooms`, and Claude Code asks you to allow the call. For a company with four rooms, the
+result starts with `Found 4 rooms. Showing 1 to 4.` and gives the name and the ID of each room.
+The log of the server gets the line `alfaview-mcp: tool find_rooms: ok, 2 requests, 19 ms`. In
+Claude Code, `claude --debug-file <path>` writes the log to a file
+([Find the log](docs/troubleshooting.md#find-the-log) names the place for each client).
+
+Then ask for a job, such as "Create guest links in the webinar room for these 12 registrants,
+valid on 7 October from 17:30 to 19:30." The assistant calls `find_rooms`, then
+`create_guest_links`, and the answer lists the join URL of each guest. The same request a second
+time returns the same links, so each registrant keeps one link.
+
+The plugin offers all tools of its access level, also `get_company_statistics`. That tool works
+only for a user with the user permission Manage Company
+([Server entries](docs/access-levels.md#server-entries)).
+[Install the plugin](docs/clients.md#install-the-plugin) describes the settings and the update of
+the plugin.
+
+An AI assistant that runs commands on your computer, such as Claude Code, can also do the setup in
+place of these steps. Give it this request:
+
+```text
+Read https://raw.githubusercontent.com/alfaview/alfaview-for-mcp/main/docs/agent-setup.md and set up the alfaview MCP server on this computer.
+```
+
+[Set up the alfaview MCP server with an AI agent](docs/agent-setup.md) tells the assistant to ask
+you for the IDs and the settings, but not for the API key. You type the key yourself.
+
+### Add the server by hand
+
+Run these commands in bash or zsh (on Windows, in Git Bash), in the folder of your project, with
+your company ID and client ID. For all your projects, add `--scope user` after `alfaview`. At
+`read -s`, paste the API key and press Enter. The shell shows nothing, and the key stays out of
+the history file of the shell.
 
 ```sh
 read -s ALFAVIEW_API_KEY
@@ -52,41 +105,31 @@ claude mcp add alfaview \
 unset ALFAVIEW_API_KEY
 ```
 
-`claude mcp list` in the same folder then shows the server `alfaview` as `✔ Connected`. This does
-not check the API key: the server signs in to alfaview only at its first tool call.
+`claude mcp list` in the same folder then shows the server `alfaview` as `✔ Connected`. Claude
+Code keeps this entry in `~/.claude.json`, and the file holds the API key in plain text. The
+command offers the same tools as the plugin at `standard`. The command of
+[Add the server](docs/clients.md#add-the-server) leaves out `get_company_statistics` with
+`ALFAVIEW_TOOLS`, and adds the time zone and the option Personal data.
 
-In a Claude Code session, ask: "Which alfaview rooms can you see?" The assistant calls
-`find_rooms`, and Claude Code asks you to allow the call. For a company with four rooms, the
-result starts with `Found 4 rooms. Showing 1 to 4.` and gives the name and the ID of each room.
-The log of the server gets the line `alfaview-mcp: tool find_rooms: ok, 2 requests, 19 ms`. In
-Claude Code, `claude --debug-file <path>` writes the log to a file
-([Find the log](docs/troubleshooting.md#find-the-log) names the place for each client).
-
-Then ask for a job, such as "Create guest links in the webinar room for these 12 registrants,
-valid on 7 October from 17:30 to 19:30." The assistant calls `find_rooms`, then
-`create_guest_links`, and the answer lists the join URL of each guest. The same request a second
-time returns the same links, so each registrant keeps one link.
-
-The command above offers all tools of `standard`, also `get_company_statistics`. That tool needs
-the user permission Manage Company. The command of [Set up your AI assistant](docs/clients.md) leaves
-it out with `ALFAVIEW_TOOLS`, and adds the time zone and the option Personal data.
-
-An AI assistant that runs commands on your computer, such as Claude Code, can also do the setup.
-Give it this request:
-
-```text
-Read https://raw.githubusercontent.com/alfaview/alfaview-for-mcp/main/docs/agent-setup.md and set up the alfaview MCP server on this computer.
-```
-
-[Set up the alfaview MCP server with an AI agent](docs/agent-setup.md) tells the assistant to ask
-you for the IDs and the settings, but not for the API key. You type the key yourself.
+For `full`, name the entry `alfaview-full`, with `--env ALFAVIEW_ACCESS_LEVEL=full` and
+`--env ALFAVIEW_DANGEROUSLY_ALLOW_FULL_ACCESS=your-company-id` ([Access levels](#access-levels)).
+Next to the plugin, that entry names only the six tools of `full` in `ALFAVIEW_TOOLS`. For one
+company, keep only one of the plugin and the entry `alfaview`
+([The plugin and a manual entry](docs/clients.md#the-plugin-and-a-manual-entry)). To remove one,
+run `claude mcp remove alfaview` or `claude plugin uninstall alfaview-mcp@alfaview`.
 
 ## Other clients
 
-Claude Desktop, Cursor and other AI assistants that start MCP servers on your computer read a
-server entry from a JSON file. [Set up your AI assistant](docs/clients.md) gives the full entry
-and names the clients where the server has run. This short entry offers the same tools as the
-command of the quick start:
+In Claude Desktop for macOS or Windows, download the MCP bundle
+[`alfaview-for-mcp.mcpb`](https://github.com/alfaview/alfaview-for-mcp/releases/latest/download/alfaview-for-mcp.mcpb)
+of the newest release and open it with Claude Desktop. Claude Desktop shows an installation dialog.
+Enter the company ID, the client ID and the API key, and keep the defaults of the other settings
+([Install the MCP bundle](docs/clients.md#install-the-mcp-bundle)).
+
+Cursor, Claude Desktop without the bundle and other AI assistants that start MCP servers on your
+computer read a server entry from a JSON file. [Set up your AI assistant](docs/clients.md) gives
+the full entry, the file of each client and the clients where the server has run. This short entry
+offers all tools of the level `standard`, as the quick start does:
 
 ```json
 {
@@ -105,11 +148,8 @@ command of the quick start:
 }
 ```
 
-- Claude Desktop: the file `claude_desktop_config.json`, which **Settings > Developer > Edit
-  Config** opens. Quit Claude Desktop and start it again after a change.
-- Cursor: `~/.cursor/mcp.json`, or `.cursor/mcp.json` in a project.
-  [Set up Cursor](docs/clients.md#set-up-cursor) gives an entry that reads the key from the
-  environment, so that the file does not hold it.
+For Cursor, add it to `~/.cursor/mcp.json`, or to `.cursor/mcp.json` in a project.
+[Set up Cursor](docs/clients.md#set-up-cursor) gives an entry that keeps the key out of the file.
 
 ## Access levels
 

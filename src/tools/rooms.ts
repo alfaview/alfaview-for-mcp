@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The room tools: find_rooms, get_room and regenerate_room_passcode, then create_room and
 // update_room of the level `manage`, and delete_room of the level `full`.
 import * as z from 'zod';

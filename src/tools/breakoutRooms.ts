@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The breakout room tools of the level `manage` (the API calls a breakout room a subroom). None of
 // them emails anyone. alfaview counts a name in bytes and zod counts UTF-16 units, so each tool
 // that takes a name checks the bytes before any request.

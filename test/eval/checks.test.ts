@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The clock and the check helpers of the model eval (eval/clock.ts, eval/checks.ts).
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';

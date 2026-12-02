@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+# SPDX-License-Identifier: MIT
+
 name: Feature request
 description: Propose a new feature or a change of the server.
 labels: ["enhancement"]

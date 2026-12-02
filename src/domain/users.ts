@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // The users of the company for the MCP tools. The API shape and the rules that do not depend on MCP
 // are in ../shared/users.ts.
 import type { CallApi } from '../alfaview/client.ts';

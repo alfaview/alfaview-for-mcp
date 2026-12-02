@@ -6,8 +6,11 @@ Do the steps in order. Check the result of each step before you start the next s
 ## Rules
 
 - Never ask the person for the API key in the chat. The AI provider gets each message. The person
-  types the key into the settings dialog of the plugin, the masked prompt (`read -s`), the file or
-  the variables of step 3.
+  types the key in one of these places of step 3:
+  - the settings dialog of the plugin
+  - the settings of the MCP bundle in Claude Desktop
+  - the masked prompt (`read -s`)
+  - a file or the variables
 - Never write the API key into a file, such as `.mcp.json`, a configuration file of an AI
   assistant or a shell profile. Never give it to a command, such as `--config` of
   `claude plugin install`. Never copy it to the clipboard.
@@ -23,7 +26,9 @@ Do the steps in order. Check the result of each step before you start the next s
 
 Run `node --version`.
 
-Result: the version is 22 or later. Else, tell the person to install Node.js 22 or later, and stop.
+Result: the version is 22 or later. Else, ask the person if the AI assistant is Claude Desktop on
+macOS or Windows. If yes, continue: the MCP bundle of step 3 needs no Node.js. If no, tell the
+person to install Node.js 22 or later, and stop.
 
 ## 2. Ask the person
 
@@ -59,15 +64,23 @@ the dialog. An empty time zone gives `Europe/Berlin`. If `claude mcp list` also 
 entry `alfaview`, propose to the person to remove it. With both entries, each tool can come twice
 ([The plugin and a manual entry](clients.md#the-plugin-and-a-manual-entry)).
 
-Else, write a manual entry with the values of step 2. This is for the level `full`, an older
-Claude Code and the other AI assistants. Name the entry `alfaview` at the level `standard`, and
-`alfaview-<level>` at another level ([Server entries](access-levels.md#server-entries)). At
+In Claude Desktop on macOS or Windows, use the MCP bundle for the levels `read`, `standard` and
+`manage`. Give the person the address of the bundle of
+[Install the MCP bundle](clients.md#install-the-mcp-bundle). Do not open the file yourself. The
+person downloads the file, opens it with Claude Desktop, and types the values of step 2 and the key
+into its settings. An empty time zone gives `Europe/Berlin`.
+
+Else, write a manual entry with the values of step 2. This is for the level `full`, a list of
+tools in `ALFAVIEW_TOOLS`, an older Claude Code, Claude Desktop without the bundle and the other AI
+assistants. Name the entry `alfaview` at the level `standard`, and `alfaview-<level>` at another
+level ([Server entries](access-levels.md#server-entries)). At
 `standard`, the entry has the `ALFAVIEW_TOOLS` of [The server entry](clients.md#the-server-entry).
 At another level, it has no `ALFAVIEW_TOOLS`, so that it offers all tools of the level. The one
-exception is `full` next to the plugin, when `claude plugin list` shows `alfaview-mcp@alfaview`.
-Then the entry `alfaview-full` has only the tools of `full` in `ALFAVIEW_TOOLS`, and its arguments
-differ from those of the plugin
-([The plugin and a manual entry](clients.md#the-plugin-and-a-manual-entry)). An entry without
+exception is `full` next to the plugin, when `claude plugin list` shows `alfaview-mcp@alfaview`,
+or next to the MCP bundle in Claude Desktop. Then the entry `alfaview-full` has only the tools of
+`full` in `ALFAVIEW_TOOLS`. Next to the plugin, its arguments also differ from those of the plugin
+([The plugin and a manual entry](clients.md#the-plugin-and-a-manual-entry),
+[Edit the configuration file](clients.md#edit-the-configuration-file)). An entry without
 `ALFAVIEW_TOOLS` also offers `get_company_statistics`, which works only for a user with the user
 permission Manage Company. At `full`, also set `ALFAVIEW_DANGEROUSLY_ALLOW_FULL_ACCESS` to the
 company ID.
@@ -77,9 +90,10 @@ company ID.
   the project. Do not run them yourself: `read -s` waits for the person to type the key. The entry
   then works in this project only. For all projects, add `--scope user` after the name of the entry.
   Never add `--scope project`, because Claude Code then writes the key into `.mcp.json`.
-- Claude Desktop: add the entry of [The server entry](clients.md#the-server-entry) to
-  `mcpServers` in the file of [Set up Claude Desktop](clients.md#set-up-claude-desktop). Keep the
-  other entries of the file and the placeholder `your-api-key`. The person opens the file with
+- Claude Desktop without the bundle: add the entry of
+  [The server entry](clients.md#the-server-entry) to `mcpServers` in the file of
+  [Edit the configuration file](clients.md#edit-the-configuration-file). Keep the other entries
+  of the file and the placeholder `your-api-key`. The person opens the file with
   **Settings > Developer > Edit Config**, writes the key in place of `your-api-key` and saves the
   file. Then the person quits Claude Desktop and starts it again.
 - Cursor: add the entry of [Set up Cursor](clients.md#set-up-cursor) to `~/.cursor/mcp.json`, or
@@ -90,7 +104,7 @@ company ID.
   variables into that file, which keeps the key out of the environment of Cursor. Then the person
   quits Cursor and starts it again.
 - Another AI assistant: write the server entry in the form of that assistant, with the placeholder
-  `your-api-key`. Then continue as for Claude Desktop.
+  `your-api-key`. Then continue as for Claude Desktop without the bundle.
 
 Result: the person says that the key is in its place. You did not see the key.
 
@@ -111,8 +125,10 @@ holds the log of the server.
    chat input lists the entry. In Cursor, **Customize** in the sidebar lists the entry, turned on.
 2. In the log of the entry ([Find the log](troubleshooting.md#find-the-log)), read only the lines
    with `alfaview-mcp:`, such as with `grep 'alfaview-mcp:' <path>`. In Claude Desktop, the file
-   has the name of the entry, such as `mcp-server-alfaview-manage.log`. If you cannot open the log,
-   ask the person for these lines. The first line holds the values of step 2, such as
+   of a manual entry has the name of the entry, such as `mcp-server-alfaview-manage.log`. For the
+   MCP bundle, the lines are in `main.log` of that folder, after `[UtilityProcess stderr]`. If you
+   cannot open the log, ask the person for these lines. The first line holds the values of step 2,
+   such as
    `at level standard, time zone Europe/Berlin, personal data include`.
 3. Call `find_rooms`. If you set up an AI assistant other than your own, ask the person to ask
    that assistant: "Which alfaview rooms can you see?" The result starts with `Found`, such as
@@ -131,7 +147,9 @@ entry: `mcp__alfaview__find_rooms` for the entry `alfaview`, and
 `permissions.allow` in `~/.claude/settings.json`, the settings of the person that no project
 shares. Keep the rules that the file has.
 
-Claude Desktop and Cursor ask the person before each tool call. Add no rule there.
+Cursor asks the person before each tool call. Claude Desktop asks only in **Manual mode**, and
+the person sets each tool under **Tool permissions** of the MCP bundle
+([Install the MCP bundle](clients.md#install-the-mcp-bundle)). Add no rule there.
 
 Result: in Claude Code, `find_rooms` runs without a question.
 
@@ -146,7 +164,9 @@ question. Say where the API key is
   `~/.claude/.credentials.json`, in plain text. On Linux, its mode `0600` lets only the person
   read it. On Windows, the access rights of the user folder apply.
 - Claude Code without the plugin: `~/.claude.json`, in plain text.
-- Claude Desktop: `claude_desktop_config.json`, in plain text.
+- Claude Desktop with the MCP bundle: the settings of the bundle. The MCP bundle specification
+  tells the app to "mask input and store securely", but does not say where.
+- Claude Desktop without the bundle: `claude_desktop_config.json`, in plain text.
 - Cursor: the environment of Cursor, or the file of `envFile`.
 
 Link [Troubleshooting](troubleshooting.md) for problems.

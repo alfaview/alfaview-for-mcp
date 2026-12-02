@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // A fake alfaview API for the tests. startFakeApi serves it on 127.0.0.1, where route-fetch.ts
 // sends the requests of the built server, and fakeApiFetch serves it in the test process. It
 // answers from a FakeState, applies the writes to it, and checks each request against the spec.

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+// SPDX-License-Identifier: MIT
+
 // docs/tools.md is the reference of the tools that scripts/tools-doc.ts writes from the tool
 // definitions. A change of a tool fails here until `npm run docs:tools` writes the page again.
 import assert from 'node:assert/strict';

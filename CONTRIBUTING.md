@@ -30,7 +30,9 @@ npm ci --ignore-scripts
 npm run typecheck
 npm test
 npm run build
+npm run bundle
 ```
 
 The tests use mocks and a fake alfaview API on your computer. They send no request to the alfaview
-API.
+API. `npm run bundle` writes the MCP bundle for Claude Desktop, `bundle/alfaview-for-mcp.mcpb`, and
+starts the server of the bundle without a request to the alfaview API.
